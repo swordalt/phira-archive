@@ -4,10 +4,10 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:05:17Z",
-    "lastChanged": "2026-11-27T18:51:50Z",
-    "revisions": 3
+    "lastChanged": "2026-11-28T18:51:35Z",
+    "revisions": 4
   },
-  "chartUpdated": "2026-11-27T15:46:43.948064590Z",
+  "chartUpdated": "2026-11-27T15:46:43.948064Z",
   "charter": "LUCA feat. Kamoi",
   "composer": "MUERTE",
   "created": "2026-09-15T15:26:20.324975Z",
@@ -21,15 +21,15 @@
   "level": "SV  Lv.?",
   "name": "SOAP MUMMIES",
   "preview": "https://phira.5wyxi.com/files/f8b131be-f849-4eae-b58b-8df239641277",
-  "ranked": false,
-  "rating": 0.8572679,
-  "ratingCount": 34,
+  "ranked": true,
+  "rating": 0.8312767,
+  "ratingCount": 46,
   "reviewed": true,
-  "stable": false,
-  "stableRequest": true,
+  "stable": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-27T15:46:43.948064590Z",
+  "updated": "2026-11-27T15:46:43.948064Z",
   "uploader": 33817
 }

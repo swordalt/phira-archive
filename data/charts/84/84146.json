@@ -4,32 +4,32 @@
       "regular"
     ],
     "firstSeen": "2026-11-15T16:59:36Z",
-    "lastChanged": "2026-11-21T09:39:06Z",
-    "revisions": 2
+    "lastChanged": "2026-11-28T18:51:35Z",
+    "revisions": 3
   },
-  "chartUpdated": "2026-11-15T16:19:58.472134Z",
+  "chartUpdated": "2026-11-28T12:26:16.160315Z",
   "charter": "DouBlE inspIRE",
   "composer": "Toby Fox vs. Camellia",
   "created": "2026-11-15T16:19:58.472134Z",
   "description": "6thWJC\nCatFish vs. hqdhqhqk\n经双方同意由我上传\n/续标识",
   "difficulty": 15.900001,
-  "file": "https://phira.5wyxi.com/files/78976a41-94a0-4f94-8018-498474751dc7",
+  "file": "https://phira.5wyxi.com/files/2429b30a-d67a-4ec4-a929-73b096793af6",
   "hidden": false,
   "id": 84146,
-  "illustration": "https://phira.5wyxi.com/files/155e4be7-bf32-4493-a2c1-7d4fe2e1de77",
+  "illustration": "https://phira.5wyxi.com/files/99d69d8d-b9f4-4f1b-94b4-0bc5c055de49",
   "illustrator": "Anyone else",
   "level": "IN  Lv.15",
   "name": "Summerblue",
-  "preview": "https://phira.5wyxi.com/files/613c34b5-6b24-4c47-a4e7-554b50663c91",
+  "preview": "https://phira.5wyxi.com/files/441e5a3c-2366-400c-9f5e-dddfc77a274f",
   "ranked": false,
-  "rating": 0.86997426,
-  "ratingCount": 34,
-  "reviewed": true,
+  "rating": 0.87690187,
+  "ratingCount": 43,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-15T16:32:48.482972Z",
+  "updated": "2026-11-28T12:26:16.160315Z",
   "uploader": 15636
 }
