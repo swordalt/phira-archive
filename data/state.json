@@ -6,7 +6,7 @@
       "maxId": 85100
     },
     "regular": {
-      "apiCount": 9807,
+      "apiCount": 9806,
       "archived": 10022,
       "maxId": 85709
     },
@@ -21,8 +21,8 @@
       "maxId": 79472
     }
   },
-  "generated": "2026-11-29T13:58:39Z",
-  "lastPoll": "2026-11-29T08:39:22Z",
+  "generated": "2026-11-29T17:42:40Z",
+  "lastPoll": "2026-11-29T17:42:40Z",
   "lastSweep": "2026-11-29T13:58:39Z",
   "localBackup": {
     "archived": 526,
