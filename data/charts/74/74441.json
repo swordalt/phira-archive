@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:05:10Z",
-    "lastChanged": "2026-11-22T12:59:09Z",
-    "revisions": 2
+    "lastChanged": "2026-11-29T13:53:27Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-08-19T13:25:46.723148Z",
   "charter": "?!GG!?",
@@ -24,9 +24,9 @@
   "ranked": false,
   "rating": 0.83474106,
   "ratingCount": 81,
-  "reviewed": false,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],

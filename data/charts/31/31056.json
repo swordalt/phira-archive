@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:02:52Z",
-    "lastChanged": "2026-11-22T12:54:33Z",
-    "revisions": 2
+    "lastChanged": "2026-11-29T13:48:33Z",
+    "revisions": 3
   },
   "chartUpdated": "2024-12-25T15:34:56.762642Z",
   "charter": "fkh",
@@ -22,11 +22,11 @@
   "name": "Class Memories",
   "preview": "https://phira.5wyxi.com/files/9b3aca95-f7fe-4745-b9a5-e585dbac5230",
   "ranked": false,
-  "rating": 0.8651145,
-  "ratingCount": 438,
-  "reviewed": true,
+  "rating": 0.8645498,
+  "ratingCount": 439,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],

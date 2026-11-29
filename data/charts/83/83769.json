@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-14T03:05:38Z",
-    "lastChanged": "2026-11-15T16:59:36Z",
-    "revisions": 2
+    "lastChanged": "2026-11-29T13:53:52Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-11-13T12:46:01.476956Z",
   "charter": "Suikmilk",
@@ -22,12 +22,13 @@
   "name": "Rain",
   "preview": "https://phira.5wyxi.com/files/8008b99e-ab89-4976-8951-8326865f087c",
   "ranked": true,
-  "rating": 0.94626474,
-  "ratingCount": 140,
+  "rating": 0.90049183,
+  "ratingCount": 1043,
   "reviewed": true,
   "stable": true,
   "stableRequest": false,
   "tags": [
+    "Dynamix",
     "regular"
   ],
   "updated": "2026-11-14T01:23:21.758924Z",

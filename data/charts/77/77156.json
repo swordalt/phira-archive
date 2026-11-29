@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:05:14Z",
-    "lastChanged": "2026-11-22T12:59:14Z",
-    "revisions": 2
+    "lastChanged": "2026-11-29T13:53:37Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-09-05T09:52:41.381488Z",
   "charter": "Lux",
@@ -22,11 +22,11 @@
   "name": "Mesheer",
   "preview": "https://phira.5wyxi.com/files/b5d1c197-eb16-4dd4-bb70-61f886776ca6",
   "ranked": false,
-  "rating": 0.8870545,
+  "rating": 0.8871584,
   "ratingCount": 91,
-  "reviewed": false,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],

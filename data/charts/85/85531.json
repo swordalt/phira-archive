@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-29T08:39:11Z",
-    "lastChanged": "2026-11-29T08:39:11Z",
-    "revisions": 1
+    "lastChanged": "2026-11-29T13:53:55Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-28T14:54:17.360795Z",
   "charter": "「for all」",
@@ -22,11 +22,11 @@
   "name": "Virtual to Live",
   "preview": "https://phira.5wyxi.com/files/68c8eeae-2b50-480a-bd1d-c1619e9f2192",
   "ranked": false,
-  "rating": 0.85368466,
-  "ratingCount": 11,
-  "reviewed": true,
+  "rating": 0.9102166,
+  "ratingCount": 12,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
