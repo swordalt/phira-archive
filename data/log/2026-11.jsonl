@@ -14272,3 +14272,8 @@
 {"changed": ["chartUpdated", "file", "illustration", "preview", "reviewed", "stableRequest", "updated"], "division": "regular", "event": "updated", "id": 84146, "ts": "2026-11-28T18:51:35Z"}
 {"changed": ["chartUpdated", "ranked", "stable", "stableRequest", "updated"], "division": "regular", "event": "updated", "id": 78201, "ts": "2026-11-28T18:51:35Z"}
 {"changed": ["updated"], "division": "regular", "event": "updated", "id": 85010, "ts": "2026-11-29T00:29:41Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85594, "ts": "2026-11-29T08:39:11Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85574, "ts": "2026-11-29T08:39:11Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85531, "ts": "2026-11-29T08:39:11Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85361, "ts": "2026-11-29T08:39:11Z"}
+{"changed": ["chartUpdated", "file", "illustration", "preview", "updated"], "division": "regular", "event": "updated", "id": 84907, "ts": "2026-11-29T08:39:11Z"}
