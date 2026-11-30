@@ -14294,3 +14294,7 @@
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 85702, "ts": "2026-11-29T13:53:55Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 85709, "ts": "2026-11-29T13:53:55Z"}
 {"changed": ["reviewed", "stableRequest", "updated"], "division": "regular", "event": "updated", "id": 85709, "ts": "2026-11-29T23:59:58Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85782, "ts": "2026-11-30T21:16:12Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85769, "ts": "2026-11-30T21:16:12Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85628, "ts": "2026-11-30T21:16:12Z"}
+{"changed": ["*new*"], "division": "plain", "event": "new", "id": 85770, "ts": "2026-11-30T21:16:18Z"}

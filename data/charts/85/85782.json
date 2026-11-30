@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-11-30T21:16:12Z",
+    "lastChanged": "2026-11-30T21:16:12Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-11-30T10:09:17.496119Z",
+  "charter": "2462835",
+  "composer": "aren park",
+  "created": "2026-11-30T10:09:17.496119Z",
+  "description": "谱师本人上传\n因为上传问题去掉了一位曲师名\n大概是谱师本人澄清time machine不禁传被毕业了吧，太强了，谱面补档\n\n*Time Machine谱面永远不会禁传，上传和下架都不代表会禁传",
+  "difficulty": 6.799999,
+  "file": "https://phira.5wyxi.com/files/9a818ca7-f28d-4f9d-bd87-7a69d218af75",
+  "hidden": false,
+  "id": 85782,
+  "illustration": "https://phira.5wyxi.com/files/3a305463-e0de-453a-b87e-8fdf02c5db87",
+  "illustrator": "aren park",
+  "level": "HD Lv.6",
+  "name": "Time Machine",
+  "preview": "https://phira.5wyxi.com/files/6d472ea3-7aca-4d70-a2f8-7b3815ca0bac",
+  "ranked": false,
+  "rating": 0.9506435,
+  "ratingCount": 105,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-11-30T15:45:07.614635Z",
+  "uploader": 1498506
+}
