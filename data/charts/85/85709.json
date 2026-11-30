@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-29T13:53:55Z",
-    "lastChanged": "2026-11-29T13:53:55Z",
-    "revisions": 1
+    "lastChanged": "2026-11-29T23:59:58Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-29T12:54:20.375505Z",
   "charter": "LUCA `Out of the Nightmare`",
@@ -22,14 +22,14 @@
   "name": "Narwhal-Forsaken Nightmare",
   "preview": "https://phira.5wyxi.com/files/094eca8f-f9c8-4186-aaa0-9686396670d5",
   "ranked": false,
-  "rating": null,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.8142219,
+  "ratingCount": 6,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-29T13:52:23.755977080Z",
+  "updated": "2026-11-29T13:52:23.755977Z",
   "uploader": 33817
 }

@@ -14293,3 +14293,4 @@
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 85696, "ts": "2026-11-29T13:53:55Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 85702, "ts": "2026-11-29T13:53:55Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 85709, "ts": "2026-11-29T13:53:55Z"}
+{"changed": ["reviewed", "stableRequest", "updated"], "division": "regular", "event": "updated", "id": 85709, "ts": "2026-11-29T23:59:58Z"}
