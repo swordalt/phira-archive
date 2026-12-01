@@ -4,10 +4,10 @@
       "regular"
     ],
     "firstSeen": "2026-11-25T22:26:14Z",
-    "lastChanged": "2026-11-26T23:45:44Z",
-    "revisions": 4
+    "lastChanged": "2026-12-01T10:44:48Z",
+    "revisions": 5
   },
-  "chartUpdated": "2026-11-26T15:09:50.328063188Z",
+  "chartUpdated": "2026-11-26T15:09:50.328063Z",
   "charter": "YSTAR-T IN HAMSTER BALL",
   "composer": "Peter Hajba",
   "created": "2026-11-25T14:11:40.380884Z",
@@ -22,14 +22,14 @@
   "name": "The Master Race",
   "preview": "https://phira.5wyxi.com/files/2b0d1d91-f0d0-40f0-a796-e1b7ea30890a",
   "ranked": false,
-  "rating": 0.9031564,
-  "ratingCount": 95,
+  "rating": 0.9204422,
+  "ratingCount": 296,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-26T15:09:50.328063188Z",
+  "updated": "2026-11-26T15:09:50.328063Z",
   "uploader": 1213694
 }

@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-30T21:16:12Z",
-    "lastChanged": "2026-11-30T21:16:12Z",
-    "revisions": 1
+    "lastChanged": "2026-12-01T10:44:48Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-30T05:51:05.275607Z",
   "charter": "[Rakio9] since 2008",
@@ -22,8 +22,8 @@
   "name": "Pure Ruby",
   "preview": "https://phira.5wyxi.com/files/369cd02b-c361-4041-9f0e-04fe7202a30e",
   "ranked": false,
-  "rating": 0.8892123,
-  "ratingCount": 20,
+  "rating": 0.88834697,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -33,6 +33,6 @@
     "看到这个的是给",
     "regular"
   ],
-  "updated": "2026-11-30T12:44:53.588921Z",
+  "updated": "2026-11-30T12:44:53.588921642Z",
   "uploader": 4571581
 }
