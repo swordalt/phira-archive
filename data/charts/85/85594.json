@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-29T08:39:11Z",
-    "lastChanged": "2026-11-29T13:53:55Z",
-    "revisions": 2
+    "lastChanged": "2026-12-02T08:50:52Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-11-29T02:34:53.241676Z",
   "charter": "SPtam",
@@ -22,14 +22,14 @@
   "name": "Συζυγ□α (Syzygia)",
   "preview": "https://phira.5wyxi.com/files/8b9f64eb-137b-4ffd-90fb-3964cfae94d5",
   "ranked": false,
-  "rating": 0.8880033,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.90583724,
+  "ratingCount": 83,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-29T03:36:30.460467610Z",
+  "updated": "2026-11-29T03:36:30.460467Z",
   "uploader": 1307030
 }
