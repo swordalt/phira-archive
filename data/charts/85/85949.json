@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-03T11:22:01Z",
+    "lastChanged": "2026-12-03T11:22:01Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-02T14:45:23.407942Z",
+  "charter": "YSTAR-T",
+  "composer": "Michelangelo Apanay/aren park",
+  "created": "2026-12-02T14:45:23.407942Z",
+  "description": "谱师本人上传\r\n物量 700\r\n定数 7.5\r\nTime Machine谱面追加IN难度",
+  "difficulty": 9.0,
+  "file": "https://phira.5wyxi.com/files/bff82913-8545-436e-81a9-487e7c9a9605",
+  "hidden": false,
+  "id": 85949,
+  "illustration": "https://phira.5wyxi.com/files/96f4526a-eecf-4358-8fbd-91e424077f3a",
+  "illustrator": "YSTAR-T+Original",
+  "level": "IN Lv.9",
+  "name": "Time Machine",
+  "preview": "https://phira.5wyxi.com/files/88dbd7f0-2f21-49b1-89ed-673be8670236",
+  "ranked": false,
+  "rating": 0.94930464,
+  "ratingCount": 525,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-02T14:50:08.644847Z",
+  "uploader": 1213694
+}

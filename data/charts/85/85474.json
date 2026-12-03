@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-28T18:51:34Z",
-    "lastChanged": "2026-11-28T18:51:34Z",
-    "revisions": 1
+    "lastChanged": "2026-12-03T11:22:01Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-28T11:41:08.320960Z",
   "charter": "The Pigeon Of Night",
@@ -22,11 +22,11 @@
   "name": "Le Porteur d'Ombre",
   "preview": "https://phira.5wyxi.com/files/cb88c89a-b892-468e-98a1-da6f3db1390a",
   "ranked": false,
-  "rating": 0.9380386,
-  "ratingCount": 0,
-  "reviewed": false,
+  "rating": 0.9179078,
+  "ratingCount": 196,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],
