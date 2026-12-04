@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-04T16:54:26Z",
+    "lastChanged": "2026-12-04T16:54:26Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-02T05:04:01.943223Z",
+  "charter": "Lin&x3",
+  "composer": "STEAKA",
+  "created": "2026-12-02T05:04:01.943223Z",
+  "description": "本人上传，修复上一版长条消失bug",
+  "difficulty": 16.5,
+  "file": "https://phira.5wyxi.com/files/e10606f6-4285-472c-b874-5a74afbc5810",
+  "hidden": false,
+  "id": 85907,
+  "illustration": "https://phira.5wyxi.com/files/5e059e6a-a947-405c-988e-38838171cc01",
+  "illustrator": "STEAKA",
+  "level": "IN Lv.16",
+  "name": "SAN値直葬",
+  "preview": "https://phira.5wyxi.com/files/6dd39fec-5b0d-4e9b-9b9e-02ac11875e63",
+  "ranked": false,
+  "rating": 0.82673097,
+  "ratingCount": 29,
+  "reviewed": false,
+  "stable": false,
+  "stableRequest": true,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-04T08:02:51.092847Z",
+  "uploader": 127325
+}

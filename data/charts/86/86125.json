@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-04T16:54:26Z",
+    "lastChanged": "2026-12-04T16:54:26Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-04T16:22:30.883788Z",
+  "charter": "YSTAR-T IN HAMSTER BALL",
+  "composer": "Skaven 252",
+  "created": "2026-12-04T16:22:30.883788Z",
+  "description": "谱师本人上传\r\nIntro送combo数与Hard难度一致(55)\r\n补齐了16分双连音\r\n物量 480→512\r\n定数 13.8\r\n12.1日\r\n改谱面，改曲名,改曲师名",
+  "difficulty": 13.799999,
+  "file": "https://phira.5wyxi.com/files/bcab9206-02b1-4c13-a46a-742f53d82ae7",
+  "hidden": false,
+  "id": 86125,
+  "illustration": "https://phira.5wyxi.com/files/fa60dd9d-cec3-4737-ac4d-870f0b3cc800",
+  "illustrator": "Skaven 252",
+  "level": "IN Lv.13",
+  "name": "Master of Hamsters",
+  "preview": "https://phira.5wyxi.com/files/1883f54c-cd25-486c-8016-bc63b62052bc",
+  "ranked": false,
+  "rating": 0.7803841,
+  "ratingCount": 2,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-04T16:24:07.580885Z",
+  "uploader": 1213694
+}

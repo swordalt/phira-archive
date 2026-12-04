@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-04T16:54:26Z",
+    "lastChanged": "2026-12-04T16:54:26Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-04T16:20:37.247921Z",
+  "charter": "YSTAR-T",
+  "composer": "Cranky",
+  "created": "2026-12-04T16:20:37.247921Z",
+  "description": "谱师本人上传\r\n物量 854\r\n定数 15.0\r\n经典Cranky神曲",
+  "difficulty": 15.0,
+  "file": "https://phira.5wyxi.com/files/252a1dc8-0d8d-429b-ba16-6158dd3c33b8",
+  "hidden": false,
+  "id": 86124,
+  "illustration": "https://phira.5wyxi.com/files/9894639a-7589-4941-b406-207401d0488d",
+  "illustrator": "BMS",
+  "level": "IN Lv.15",
+  "name": "Party 4U ''holy nite mix''",
+  "preview": "https://phira.5wyxi.com/files/0439aa0d-dc6e-4779-b5e7-203ea1b8c869",
+  "ranked": false,
+  "rating": 0.81567323,
+  "ratingCount": 4,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-04T16:23:47.992679Z",
+  "uploader": 1213694
+}
