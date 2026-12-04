@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-03T11:22:17Z",
-    "lastChanged": "2026-12-03T11:22:17Z",
-    "revisions": 1
+    "lastChanged": "2026-12-04T07:48:52Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-02T13:39:02.138844Z",
   "charter": "YMEA vs. 冷影",
@@ -22,14 +22,14 @@
   "name": "Destroyer",
   "preview": "https://phira.5wyxi.com/files/488e90d7-2e1f-4068-bf32-7b6780d413cd",
   "ranked": false,
-  "rating": 0.88467604,
-  "ratingCount": 17,
+  "rating": 0.91740847,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "plain"
   ],
-  "updated": "2026-12-02T15:18:44.202717Z",
+  "updated": "2026-12-02T15:18:44.202717635Z",
   "uploader": 4477288
 }

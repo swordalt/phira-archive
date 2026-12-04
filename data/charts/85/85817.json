@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-03T11:22:17Z",
-    "lastChanged": "2026-12-03T11:22:17Z",
-    "revisions": 1
+    "lastChanged": "2026-12-04T07:48:52Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-30T15:58:58.543792Z",
   "charter": "尘晰",
@@ -22,8 +22,8 @@
   "name": "蒼の音階",
   "preview": "https://phira.5wyxi.com/files/d4a18a59-9102-44ea-8bc4-6f0b90b7e8be",
   "ranked": false,
-  "rating": 0.93601143,
-  "ratingCount": 31,
+  "rating": 0.9455022,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -31,6 +31,6 @@
     "4k",
     "plain"
   ],
-  "updated": "2026-12-02T13:20:14.479810Z",
+  "updated": "2026-12-02T13:20:14.479810869Z",
   "uploader": 4379248
 }

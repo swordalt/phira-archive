@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-03T11:22:01Z",
-    "lastChanged": "2026-12-03T11:22:01Z",
-    "revisions": 1
+    "lastChanged": "2026-12-04T07:48:46Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-02T14:45:23.407942Z",
   "charter": "YSTAR-T",
@@ -22,14 +22,14 @@
   "name": "Time Machine",
   "preview": "https://phira.5wyxi.com/files/88dbd7f0-2f21-49b1-89ed-673be8670236",
   "ranked": false,
-  "rating": 0.94930464,
-  "ratingCount": 525,
+  "rating": 0.94693214,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-02T14:50:08.644847Z",
+  "updated": "2026-12-02T14:50:08.644847442Z",
   "uploader": 1213694
 }

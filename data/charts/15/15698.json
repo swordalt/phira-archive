@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-09-21T02:05:42Z",
-    "lastChanged": "2026-11-22T13:00:17Z",
-    "revisions": 2
+    "lastChanged": "2026-12-04T07:48:53Z",
+    "revisions": 3
   },
   "chartUpdated": "2024-02-15T01:19:41.719670Z",
   "charter": "喜食天禄",
@@ -13,16 +13,16 @@
   "created": "2024-02-15T01:19:41.719670Z",
   "description": "b站@喜食天禄",
   "difficulty": 30.0,
-  "file": "https://phira.5wyxi.com/files/dbc108ef-9806-42c0-9a39-58650ccfcd00",
+  "file": "https://phira.5wyxi.com/files/417fddb7-c31d-4fee-940a-5bf1c1c5db00",
   "hidden": false,
   "id": 15698,
-  "illustration": "https://phira.5wyxi.com/files/fbc5fa5c-0f91-469d-8eeb-f0c97c098673",
+  "illustration": "https://phira.5wyxi.com/files/96fd250a-5cf2-4fff-8e1c-020845072bb4",
   "illustrator": "",
-  "level": "hard lv.30",
+  "level": "4K",
   "name": "有兽焉主题曲",
-  "preview": "https://phira.5wyxi.com/files/ce06b474-65ab-4afe-9fde-32ac0a68745f",
+  "preview": "https://phira.5wyxi.com/files/bbc3236f-5fc2-4a0b-97d3-ee476f83b978",
   "ranked": false,
-  "rating": 0.9255911,
+  "rating": 0.92625195,
   "ratingCount": 109,
   "reviewed": true,
   "stable": false,
@@ -30,6 +30,6 @@
   "tags": [
     "plain"
   ],
-  "updated": "2024-02-15T01:19:41.719670Z",
+  "updated": "2026-12-04T04:15:47.637103997Z",
   "uploader": 4797
 }

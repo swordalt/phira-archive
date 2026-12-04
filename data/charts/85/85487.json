@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-04T07:48:46Z",
+    "lastChanged": "2026-12-04T07:48:46Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-11-28T12:12:36.183711Z",
+  "charter": "8368",
+  "composer": "SJQ音福",
+  "created": "2026-11-28T12:12:36.183711Z",
+  "description": "本人上传，将侧重点放在了配置及排键上，定数来源于PPSRv2插件取整处理",
+  "difficulty": 16.500002,
+  "file": "https://phira.5wyxi.com/files/4aca4749-7e39-4626-b1a1-18e95ae1bde0",
+  "hidden": false,
+  "id": 85487,
+  "illustration": "https://phira.5wyxi.com/files/d0c17f73-4455-4827-adb3-7d7d70ab6b4b",
+  "illustrator": "Unknow",
+  "level": "AT Lv.16",
+  "name": "樱落繁花",
+  "preview": "https://phira.5wyxi.com/files/e84d2684-6648-45ed-a04e-badacf11f9a4",
+  "ranked": false,
+  "rating": 0.933097,
+  "ratingCount": 98,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-03T14:49:35.643351Z",
+  "uploader": 8368
+}
