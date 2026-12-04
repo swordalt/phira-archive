@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-04T16:54:26Z",
-    "lastChanged": "2026-12-04T16:54:26Z",
-    "revisions": 1
+    "lastChanged": "2026-12-04T23:49:55Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-04T13:10:00.620508Z",
   "charter": "7poLoyo & shiyuan.",
@@ -22,14 +22,14 @@
   "name": "Ticking Away",
   "preview": "https://phira.5wyxi.com/files/72e253c8-6957-4652-8ea9-28774f90f7b3",
   "ranked": false,
-  "rating": 0.9127732,
-  "ratingCount": 72,
+  "rating": 0.9213778,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-04T13:32:29.196665Z",
+  "updated": "2026-12-04T13:32:29.196665043Z",
   "uploader": 7305
 }
