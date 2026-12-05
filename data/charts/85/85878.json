@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-05T07:30:16Z",
+    "lastChanged": "2026-12-05T07:30:16Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-01T14:23:57.904947Z",
+  "charter": "LiuYu",
+  "composer": "徐梦圆",
+  "created": "2026-12-01T14:23:57.904947Z",
+  "description": "第一次制谱,可能有很多不完善的地方,欢迎指出\n我的哔哩哔哩账号UID:3546736270248921",
+  "difficulty": 10.0,
+  "file": "https://phira.5wyxi.com/files/b762a2fc-477c-4348-a1ce-8a5a2bbebb00",
+  "hidden": false,
+  "id": 85878,
+  "illustration": "https://phira.5wyxi.com/files/69a14b0c-9b92-40ac-8ff4-8986107bc3e1",
+  "illustrator": "LiuYu",
+  "level": "IN Lv.10",
+  "name": "China-p",
+  "preview": "https://phira.5wyxi.com/files/c8536355-8d7e-48d9-939f-566bb3ec46db",
+  "ranked": false,
+  "rating": 0.8478305,
+  "ratingCount": 6,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-05T06:49:36.851181Z",
+  "uploader": 1845633
+}

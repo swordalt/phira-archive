@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-05T07:30:16Z",
+    "lastChanged": "2026-12-05T07:30:16Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-05T04:03:37.517062Z",
+  "charter": "LinN3v_Re",
+  "composer": "STEAKA",
+  "created": "2026-12-05T04:03:37.517062Z",
+  "description": "修改了无法AP的bug",
+  "difficulty": 16.0,
+  "file": "https://phira.5wyxi.com/files/330a20f0-213a-4cf5-8824-28bf8c6a97e1",
+  "hidden": false,
+  "id": 86177,
+  "illustration": "https://phira.5wyxi.com/files/628f2e5b-7f27-455d-89df-514061820010",
+  "illustrator": "STEAKA",
+  "level": "IN Lv.16",
+  "name": "SAN値直葬",
+  "preview": "https://phira.5wyxi.com/files/9cf1a687-20b4-41b4-ae54-5a3dc09d45d2",
+  "ranked": false,
+  "rating": 0.7731828,
+  "ratingCount": 7,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-05T06:41:35.886890Z",
+  "uploader": 127325
+}
