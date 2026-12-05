@@ -49,3 +49,5 @@
 {"changed": ["chartUpdated", "description", "file", "illustration", "preview", "updated"], "division": "regular", "event": "updated", "id": 77885, "ts": "2026-12-05T17:05:22Z"}
 {"changed": ["updated"], "division": "regular", "event": "updated", "id": 84375, "ts": "2026-12-05T17:05:22Z"}
 {"changed": ["*new*"], "division": "plain", "event": "new", "id": 86285, "ts": "2026-12-05T17:05:27Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85665, "ts": "2026-12-05T23:10:54Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 86285, "ts": "2026-12-05T23:10:59Z"}
