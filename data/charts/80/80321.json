@@ -4,32 +4,32 @@
       "regular"
     ],
     "firstSeen": "2026-10-06T10:07:15Z",
-    "lastChanged": "2026-11-22T12:59:24Z",
-    "revisions": 3
+    "lastChanged": "2026-12-05T17:05:22Z",
+    "revisions": 4
   },
-  "chartUpdated": "2026-10-05T15:09:51.992919Z",
+  "chartUpdated": "2026-12-05T14:59:28.236410Z",
   "charter": "4×4 Demiourgia:\"BIRTH\"",
   "composer": "Castanea(kuro+seatrus+D-D-Dice+Halv)",
   "created": "2026-10-05T15:09:51.992919Z",
   "description": "6thWJC G3 No.1\n同时也是本人生贺预热谱\n本谱围绕“四元素创生”设计了几处小巧思，希望大家喜欢（）\n谱师本人上传",
   "difficulty": 16.0,
-  "file": "https://phira.5wyxi.com/files/99577bf8-0c97-491b-a38d-8cf7aadcd67f",
+  "file": "https://phira.5wyxi.com/files/4ce2945d-0e8e-420e-95fe-2bbb27e9e2d2",
   "hidden": false,
   "id": 80321,
-  "illustration": "https://phira.5wyxi.com/files/f72da437-2acf-4970-a57a-af81255be364",
+  "illustration": "https://phira.5wyxi.com/files/4ffd78fd-31d3-43c4-a820-952eaea6812d",
   "illustrator": "OverRapid © Team ArcStar Inc.(Chloe modified)",
   "level": "IN  Lv.16",
   "name": "Quattro Elements Dimiourgia",
-  "preview": "https://phira.5wyxi.com/files/1e205e94-d6e0-4a59-8fd7-1da3710393f8",
+  "preview": "https://phira.5wyxi.com/files/31392f86-e7cc-4840-860b-880788ef3a41",
   "ranked": false,
-  "rating": 0.9011856,
-  "ratingCount": 96,
-  "reviewed": true,
+  "rating": 0.9040565,
+  "ratingCount": 100,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-10-06T05:29:17.472550Z",
+  "updated": "2026-12-05T14:59:28.236410Z",
   "uploader": 17698
 }

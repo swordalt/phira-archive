@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-05T07:30:16Z",
-    "lastChanged": "2026-12-05T07:30:16Z",
-    "revisions": 1
+    "lastChanged": "2026-12-05T17:05:21Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-01T14:23:57.904947Z",
   "charter": "LiuYu",
@@ -22,14 +22,14 @@
   "name": "China-p",
   "preview": "https://phira.5wyxi.com/files/c8536355-8d7e-48d9-939f-566bb3ec46db",
   "ranked": false,
-  "rating": 0.8478305,
-  "ratingCount": 6,
+  "rating": 0.8888779,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-05T06:49:36.851181Z",
+  "updated": "2026-12-05T06:49:36.851181593Z",
   "uploader": 1845633
 }

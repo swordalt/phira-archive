@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-05T07:30:16Z",
-    "lastChanged": "2026-12-05T07:30:16Z",
-    "revisions": 1
+    "lastChanged": "2026-12-05T17:05:21Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-04T15:29:37.453441Z",
   "charter": "F!nn",
@@ -22,14 +22,14 @@
   "name": "OMG",
   "preview": "https://phira.5wyxi.com/files/bb6b9b93-0def-4f12-be8f-a5af8327121b",
   "ranked": false,
-  "rating": 0.80549586,
-  "ratingCount": 9,
+  "rating": 0.901893,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-05T06:50:26.965214Z",
+  "updated": "2026-12-05T06:50:26.965214426Z",
   "uploader": 4650
 }
