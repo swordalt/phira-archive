@@ -4,10 +4,10 @@
       "regular"
     ],
     "firstSeen": "2026-10-07T17:46:22Z",
-    "lastChanged": "2026-12-05T17:05:22Z",
-    "revisions": 4
+    "lastChanged": "2026-12-06T23:15:42Z",
+    "revisions": 5
   },
-  "chartUpdated": "2026-12-05T15:12:06.535824569Z",
+  "chartUpdated": "2026-12-05T15:12:06.535824Z",
   "charter": "∅Memoir of \"Administrat∅R\"∅",
   "composer": "onoken a.k.a. owl*tree",
   "created": "2026-10-07T16:25:17.707194Z",
@@ -21,15 +21,15 @@
   "level": "AT  Lv.18",
   "name": "Melodiniq",
   "preview": "https://phira.5wyxi.com/files/960f6d23-64fb-4993-8e2f-34d17df874d4",
-  "ranked": false,
-  "rating": 0.94625425,
-  "ratingCount": 262,
+  "ranked": true,
+  "rating": 0.94607747,
+  "ratingCount": 287,
   "reviewed": true,
-  "stable": false,
-  "stableRequest": true,
+  "stable": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-05T15:12:06.535824569Z",
+  "updated": "2026-12-05T15:12:06.535824Z",
   "uploader": 148983
 }
