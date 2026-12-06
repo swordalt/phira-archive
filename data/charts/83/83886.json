@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-14T16:59:13Z",
-    "lastChanged": "2026-11-20T20:00:22Z",
-    "revisions": 5
+    "lastChanged": "2026-12-06T14:04:38Z",
+    "revisions": 6
   },
   "chartUpdated": "2026-11-18T10:30:21.212015Z",
   "charter": "CLWN23333",
@@ -22,11 +22,11 @@
   "name": "FX戦士くるみちゃん (Nerfed)",
   "preview": "https://phira.5wyxi.com/files/69d9e5ea-307c-4ed2-b8ef-67154b2b6f52",
   "ranked": false,
-  "rating": 0.89496,
-  "ratingCount": 169,
-  "reviewed": false,
+  "rating": 0.8847563,
+  "ratingCount": 245,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],

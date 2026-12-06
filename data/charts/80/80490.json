@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-10-07T10:08:55Z",
-    "lastChanged": "2026-11-22T12:59:25Z",
-    "revisions": 2
+    "lastChanged": "2026-12-06T14:04:27Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-10-07T03:01:17.240460Z",
   "charter": "続く...",
@@ -22,11 +22,11 @@
   "name": "Rule The World",
   "preview": "https://phira.5wyxi.com/files/b72a59e4-561f-43fb-9da1-89fe548928ee",
   "ranked": false,
-  "rating": 0.9522915,
-  "ratingCount": 155,
-  "reviewed": false,
+  "rating": 0.9509826,
+  "ratingCount": 165,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],

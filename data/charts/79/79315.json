@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-09-28T15:20:32Z",
-    "lastChanged": "2026-11-22T12:59:23Z",
-    "revisions": 5
+    "lastChanged": "2026-12-06T14:04:22Z",
+    "revisions": 6
   },
   "chartUpdated": "2026-09-27T14:23:05.041475Z",
   "charter": "LsenY",
@@ -22,11 +22,11 @@
   "name": "MALEFIC",
   "preview": "https://phira.5wyxi.com/files/a0f11d1c-b4d1-476e-930e-4fcc6f7054b8",
   "ranked": false,
-  "rating": 0.8600965,
-  "ratingCount": 60,
-  "reviewed": false,
+  "rating": 0.8622834,
+  "ratingCount": 61,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "键盘",
     "regular"

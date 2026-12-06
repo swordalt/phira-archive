@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-07T16:20:59Z",
-    "lastChanged": "2026-11-22T12:59:31Z",
-    "revisions": 4
+    "lastChanged": "2026-12-06T14:04:38Z",
+    "revisions": 5
   },
   "chartUpdated": "2026-11-07T15:07:29.514064Z",
   "charter": "7poLoyo/LiveYud/CelyndrA",
@@ -22,11 +22,11 @@
   "name": "℉",
   "preview": "https://phira.5wyxi.com/files/893822ef-438c-46a3-87ea-fcbff623bec6",
   "ranked": false,
-  "rating": 0.9174744,
-  "ratingCount": 129,
-  "reviewed": false,
+  "rating": 0.92253435,
+  "ratingCount": 155,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "hyperflip",
     "高难",

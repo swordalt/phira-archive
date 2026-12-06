@@ -4,32 +4,32 @@
       "regular"
     ],
     "firstSeen": "2026-09-24T19:03:22Z",
-    "lastChanged": "2026-11-22T12:59:21Z",
-    "revisions": 4
+    "lastChanged": "2026-12-06T14:04:20Z",
+    "revisions": 5
   },
-  "chartUpdated": "2026-10-04T14:18:30.255741Z",
+  "chartUpdated": "2026-12-06T08:32:30.595062394Z",
   "charter": "XerdouS",
   "composer": "夢限大みゅーたいぷ",
   "created": "2026-09-24T16:19:55.109529Z",
-  "description": "又将去往哪里呢，又将遇见什么呢，又将成为什么呢，又将如何生存呢。\r\n\n———怀着这样的心情。\r\n2026.10.4更新 调整了了576cb，现在hold不会和双押形成三押了。",
-  "difficulty": 15.200001,
-  "file": "https://phira.5wyxi.com/files/8d2b8bb7-70cf-4172-aab6-a65416c97c23",
+  "description": "又将去往哪里呢，又将遇见什么呢，又将成为什么呢，又将如何生存呢。\r\n\n———怀着这样的心情。\r\n2026.10.4更新 调整了571cb，现在hold不会和双押形成三押了。\r\n2026.12.4更新 修复了596cb的判定问题与151cb的采音错误，优化了部分动效表现。",
+  "difficulty": 15.300001,
+  "file": "https://phira.5wyxi.com/files/087c270e-efc6-4d84-aa0f-f3701ec51cec",
   "hidden": false,
   "id": 78876,
-  "illustration": "https://phira.5wyxi.com/files/4f9b27ac-b91e-4538-ba95-ca96a07fa424",
+  "illustration": "https://phira.5wyxi.com/files/79c8eb9c-efcd-4747-8202-d393f473bc7f",
   "illustrator": "BanG Dream",
   "level": "IN Lv.15",
   "name": "これはぼくたちの生存のあらすじ（TV Size）",
-  "preview": "https://phira.5wyxi.com/files/933a2681-725b-42c0-9041-0a8a87595e1e",
+  "preview": "https://phira.5wyxi.com/files/5135d4c0-4c1e-4fc9-9b67-010a7c7c1327",
   "ranked": false,
-  "rating": 0.9192849,
-  "ratingCount": 474,
+  "rating": 0.91901666,
+  "ratingCount": 501,
   "reviewed": true,
   "stable": false,
   "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-10-04T14:18:30.255741Z",
+  "updated": "2026-12-06T08:32:30.595062394Z",
   "uploader": 22799
 }

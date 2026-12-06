@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-10-05T15:55:11Z",
-    "lastChanged": "2026-11-22T13:03:09Z",
-    "revisions": 4
+    "lastChanged": "2026-12-06T14:08:04Z",
+    "revisions": 5
   },
   "chartUpdated": "2026-09-28T11:46:15.596696Z",
   "charter": "细菌w",
@@ -22,11 +22,11 @@
   "name": "Aquaris",
   "preview": "https://phira.5wyxi.com/files/b488b3b0-a9d1-4946-a2a4-d08f589e3a6a",
   "ranked": false,
-  "rating": 0.9291225,
-  "ratingCount": 65,
-  "reviewed": false,
+  "rating": 0.9308362,
+  "ratingCount": 75,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "6k",
     "plain"

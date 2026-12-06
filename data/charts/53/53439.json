@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:04:24Z",
-    "lastChanged": "2026-11-22T12:57:33Z",
-    "revisions": 2
+    "lastChanged": "2026-12-06T14:02:23Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-02-26T06:30:21.704462Z",
   "charter": "Kanade_cL",
@@ -22,11 +22,11 @@
   "name": "Automaton Waltz",
   "preview": "https://phira.5wyxi.com/files/f97d3db6-dc8e-49e1-8451-f3fd000c7710",
   "ranked": false,
-  "rating": 0.89344585,
-  "ratingCount": 170,
-  "reviewed": true,
+  "rating": 0.89087385,
+  "ratingCount": 172,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "双指",
     "无Hold",

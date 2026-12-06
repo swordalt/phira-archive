@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:03:37Z",
-    "lastChanged": "2026-11-22T12:56:09Z",
-    "revisions": 2
+    "lastChanged": "2026-12-06T14:00:41Z",
+    "revisions": 3
   },
   "chartUpdated": "2025-08-22T18:07:36.941591Z",
   "charter": "突然変異のtwotthrees & Sakuyaです",
@@ -22,11 +22,11 @@
   "name": "Mutation",
   "preview": "https://phira.5wyxi.com/files/889f94be-337e-430a-a912-6e4dcbcea7cb",
   "ranked": false,
-  "rating": 0.9249232,
-  "ratingCount": 333,
-  "reviewed": true,
+  "rating": 0.9254492,
+  "ratingCount": 338,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],

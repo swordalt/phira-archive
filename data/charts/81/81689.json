@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-10-21T04:33:46Z",
-    "lastChanged": "2026-11-22T12:59:28Z",
-    "revisions": 4
+    "lastChanged": "2026-12-06T14:04:31Z",
+    "revisions": 5
   },
   "chartUpdated": "2026-10-20T15:17:34.785317Z",
   "charter": "It's Showtime❤",
@@ -22,11 +22,11 @@
   "name": "VVelcome!!",
   "preview": "https://phira.5wyxi.com/files/20772413-b872-4e7b-8da1-abd8e9c1fd21",
   "ranked": false,
-  "rating": 0.9149816,
-  "ratingCount": 78,
-  "reviewed": false,
+  "rating": 0.9119639,
+  "ratingCount": 88,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],
