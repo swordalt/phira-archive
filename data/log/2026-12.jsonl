@@ -78,3 +78,5 @@
 {"changed": ["reviewed", "stableRequest", "updated"], "division": "regular", "event": "updated", "id": 85487, "ts": "2026-12-06T16:59:54Z"}
 {"changed": ["chartUpdated", "ranked", "stable", "stableRequest", "updated"], "division": "regular", "event": "updated", "id": 80561, "ts": "2026-12-06T23:15:42Z"}
 {"changed": ["chartUpdated", "file", "illustration", "preview", "reviewed", "updated"], "division": "regular", "event": "updated", "id": 85372, "ts": "2026-12-07T07:52:32Z"}
+{"changed": ["*new*"], "division": "plain", "event": "new", "id": 86524, "ts": "2026-12-07T21:45:35Z"}
+{"changed": ["*new*"], "division": "plain", "event": "new", "id": 77749, "ts": "2026-12-07T21:45:35Z"}
