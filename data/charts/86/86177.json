@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-05T07:30:16Z",
-    "lastChanged": "2026-12-05T17:05:21Z",
-    "revisions": 2
+    "lastChanged": "2026-12-08T20:17:31Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-12-05T04:03:37.517062Z",
   "charter": "LinN3v_Re",
@@ -22,14 +22,14 @@
   "name": "SAN値直葬",
   "preview": "https://phira.5wyxi.com/files/9cf1a687-20b4-41b4-ae54-5a3dc09d45d2",
   "ranked": false,
-  "rating": 0.87886745,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.86681354,
+  "ratingCount": 173,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-05T06:41:35.886890173Z",
+  "updated": "2026-12-05T06:41:35.886890Z",
   "uploader": 127325
 }
