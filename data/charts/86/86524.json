@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-07T21:45:35Z",
-    "lastChanged": "2026-12-07T21:45:35Z",
-    "revisions": 1
+    "lastChanged": "2026-12-08T07:36:42Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-07T09:22:59.197787Z",
   "charter": "TEC109",
@@ -22,8 +22,8 @@
   "name": "Inverted World",
   "preview": "https://phira.5wyxi.com/files/015632b1-2303-46be-bf70-503a8c49f808",
   "ranked": false,
-  "rating": 0.7482895,
-  "ratingCount": 1,
+  "rating": 0.8678234,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -36,6 +36,6 @@
     "切",
     "plain"
   ],
-  "updated": "2026-12-07T14:14:52.287069Z",
+  "updated": "2026-12-07T14:14:52.287069023Z",
   "uploader": 4614205
 }
