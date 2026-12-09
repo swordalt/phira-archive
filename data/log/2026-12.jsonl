@@ -86,3 +86,6 @@
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 81539, "ts": "2026-12-08T20:17:32Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 81798, "ts": "2026-12-08T20:17:32Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 81179, "ts": "2026-12-08T20:17:32Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 81539, "ts": "2026-12-09T05:35:24Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 81798, "ts": "2026-12-09T05:35:24Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 81179, "ts": "2026-12-09T05:35:24Z"}

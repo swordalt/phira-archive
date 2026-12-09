@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-08T20:17:32Z",
-    "lastChanged": "2026-12-08T20:17:32Z",
-    "revisions": 1
+    "lastChanged": "2026-12-09T05:35:24Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-10-16T13:50:29.241760Z",
   "charter": "awaawa",
@@ -22,8 +22,8 @@
   "name": "Innocent white",
   "preview": "https://phira.5wyxi.com/files/73634257-5e5a-4b27-8537-ef94402b12c7",
   "ranked": false,
-  "rating": 0.9112429,
-  "ratingCount": 39,
+  "rating": 0.9140405,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -34,6 +34,6 @@
     "垂直判定",
     "regular"
   ],
-  "updated": "2026-12-08T13:25:02.329539Z",
+  "updated": "2026-12-08T13:25:02.329539929Z",
   "uploader": 1207843
 }

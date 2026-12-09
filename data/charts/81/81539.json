@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-08T20:17:32Z",
-    "lastChanged": "2026-12-08T20:17:32Z",
-    "revisions": 1
+    "lastChanged": "2026-12-09T05:35:24Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-10-18T11:02:53.945068Z",
   "charter": "FatPigeonOwO",
@@ -22,7 +22,7 @@
   "name": "ハイドレンジア",
   "preview": "https://phira.5wyxi.com/files/c6fcab2a-c2fd-4590-a2d9-55de2c76e761",
   "ranked": false,
-  "rating": null,
+  "rating": 0.80006,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -30,6 +30,6 @@
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-08T18:34:51.693223Z",
+  "updated": "2026-12-08T18:34:51.693223515Z",
   "uploader": 1118918
 }
