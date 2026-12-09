@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-29T13:53:55Z",
-    "lastChanged": "2026-11-29T13:53:55Z",
-    "revisions": 1
+    "lastChanged": "2026-12-09T20:39:37Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-29T12:10:22.609678Z",
   "charter": "觅觅觅冷清",
@@ -22,14 +22,14 @@
   "name": "Melodiniq",
   "preview": "https://phira.5wyxi.com/files/b1f60572-7d20-4979-9e7d-f2c68c15a9d0",
   "ranked": false,
-  "rating": null,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.8037215,
+  "ratingCount": 75,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-29T13:52:32.545221503Z",
+  "updated": "2026-11-29T13:52:32.545221Z",
   "uploader": 1409304
 }
