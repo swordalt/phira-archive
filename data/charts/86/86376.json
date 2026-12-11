@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-06T07:18:04Z",
-    "lastChanged": "2026-12-11T03:18:57Z",
-    "revisions": 3
+    "lastChanged": "2026-12-11T20:44:11Z",
+    "revisions": 4
   },
   "chartUpdated": "2026-12-06T04:54:13.003213Z",
   "charter": "小电梯",
@@ -22,11 +22,11 @@
   "name": "Railway (feat.つずな)",
   "preview": "https://phira.5wyxi.com/files/04d40174-e433-4c43-b5bb-bdf6ac2cd7c4",
   "ranked": false,
-  "rating": 0.948118,
-  "ratingCount": 391,
-  "reviewed": true,
+  "rating": 0.9490349,
+  "ratingCount": 433,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],

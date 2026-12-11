@@ -1,0 +1,39 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-11T20:44:12Z",
+    "lastChanged": "2026-12-11T20:44:12Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-10-17T08:39:29.270873Z",
+  "charter": "Sylphy",
+  "composer": "Voiski",
+  "created": "2026-10-17T08:39:29.270873Z",
+  "description": "B站：露菲Sylphy\n\n清榜致歉\n\n2026/10/17，重写了50%的配置，新加约两千个事件，并将天地交互本地化处理，添加大量引导，优化难度曲线，交互博物馆正式开业！\n\n内有叠键交互，纵连交互，三角交互，天地交互，轴交互等特大交互配置，可供新手练习。\n\n需开启双押提示，高亮音符为右手\n\n由于尾杀bof交互の10秒过于超前，收歌定数定为17.0",
+  "difficulty": 17.0,
+  "file": "https://phira.5wyxi.com/files/66dd9815-b71d-4588-b62f-9ef86c618d0c",
+  "hidden": false,
+  "id": 81308,
+  "illustration": "https://phira.5wyxi.com/files/fe996e82-a44e-45b8-b0ad-4c02b7175c0f",
+  "illustrator": "ゆぅ",
+  "level": "IN Lv.17",
+  "name": "MRS FCO (Original Mix)",
+  "preview": "https://phira.5wyxi.com/files/79d3ed8b-e3de-4175-a5bd-5f277f25d672",
+  "ranked": false,
+  "rating": 0.7482895,
+  "ratingCount": 1,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "双指",
+    "交互",
+    "特大",
+    "手序",
+    "regular"
+  ],
+  "updated": "2026-12-11T16:46:53.479890Z",
+  "uploader": 1855550
+}
