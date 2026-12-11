@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-11-30T21:16:18Z",
-    "lastChanged": "2026-12-01T10:44:54Z",
-    "revisions": 2
+    "lastChanged": "2026-12-11T03:19:11Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-11-30T05:53:04.843345Z",
   "charter": "Link to us",
@@ -22,8 +22,8 @@
   "name": "Pure Ruby",
   "preview": "https://phira.5wyxi.com/files/223fcb54-42fc-47ac-b205-50fb83f00761",
   "ranked": false,
-  "rating": 0.8459766,
-  "ratingCount": 0,
+  "rating": 0.8999328,
+  "ratingCount": 55,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -31,6 +31,6 @@
     "切",
     "plain"
   ],
-  "updated": "2026-11-30T15:53:29.352969894Z",
+  "updated": "2026-11-30T15:53:29.352969Z",
   "uploader": 4571581
 }

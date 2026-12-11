@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-11T03:18:57Z",
+    "lastChanged": "2026-12-11T03:18:57Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-10T09:27:28.381921Z",
+  "charter": "尾桔见",
+  "composer": "ueotan",
+  "created": "2026-12-10T09:27:28.381921Z",
+  "description": "本人上传\n第六谱，至于第五谱的去向暂且保密，敬请期待！\n以反手为主要难点的谱面，可能需要几次游玩获取熟练度。\n玩得开心！\n在这张谱面中：\n所有事件都为linear（1号缓动）或钩定事件\n事件数不超过3000（原定为两千）\n只使用了5条线。\n没有实质上的伪三押或衔尾问题\n针对折返反手段的手法设计说明：需要使用固定的一只手专门接住hold，另一只手根据位置出张击打flick或tap，在第一段增加了一定量的提示以降低熟练难度。我称其为“定动技”。。。？",
+  "difficulty": 14.900001,
+  "file": "https://phira.5wyxi.com/files/2dbc1e85-5819-4b34-a443-2046cdafce69",
+  "hidden": false,
+  "id": 86736,
+  "illustration": "https://phira.5wyxi.com/files/f381ca81-d98d-4860-8179-9716182af1b6",
+  "illustrator": "artemis251",
+  "level": "IN Lv.14",
+  "name": "MARIO PAINT",
+  "preview": "https://phira.5wyxi.com/files/85cbc794-1a1b-4d6d-81dc-45f3840b87b1",
+  "ranked": false,
+  "rating": 0.8943813,
+  "ratingCount": 11,
+  "reviewed": false,
+  "stable": false,
+  "stableRequest": true,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-10T11:30:00.625978Z",
+  "uploader": 1339058
+}

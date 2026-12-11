@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-02T08:51:00Z",
-    "lastChanged": "2026-12-03T11:22:17Z",
-    "revisions": 2
+    "lastChanged": "2026-12-11T03:19:11Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-11-30T23:47:42.259717Z",
   "charter": "TEC109",
@@ -22,8 +22,8 @@
   "name": "异星对决",
   "preview": "https://phira.5wyxi.com/files/836f952b-69b4-41fe-887f-3324485d5b94",
   "ranked": false,
-  "rating": 0.88439506,
-  "ratingCount": 0,
+  "rating": 0.8998658,
+  "ratingCount": 44,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -36,6 +36,6 @@
     "位移",
     "plain"
   ],
-  "updated": "2026-12-01T12:08:00.258443497Z",
+  "updated": "2026-12-01T12:08:00.258443Z",
   "uploader": 3992187
 }

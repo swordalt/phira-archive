@@ -4,8 +4,8 @@
       "visual"
     ],
     "firstSeen": "2026-09-21T02:07:06Z",
-    "lastChanged": "2026-11-19T03:15:43Z",
-    "revisions": 2
+    "lastChanged": "2026-12-11T03:19:17Z",
+    "revisions": 3
   },
   "chartUpdated": "2024-12-15T10:15:00.410364Z",
   "charter": "kgls_DTT",
@@ -22,14 +22,14 @@
   "name": "Everybody Knows",
   "preview": "https://phira.5wyxi.com/files/5a299d7d-559c-40ff-947c-869d975f2406",
   "ranked": false,
-  "rating": 0.8128963,
-  "ratingCount": 30,
+  "rating": 0.81240505,
+  "ratingCount": 34,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "visual"
   ],
-  "updated": "2026-11-19T01:34:14.999223272Z",
+  "updated": "2026-11-19T01:34:14.999223Z",
   "uploader": 736634
 }

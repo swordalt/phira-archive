@@ -4,10 +4,10 @@
       "regular"
     ],
     "firstSeen": "2026-11-28T10:14:32Z",
-    "lastChanged": "2026-12-07T07:52:32Z",
-    "revisions": 2
+    "lastChanged": "2026-12-11T03:18:58Z",
+    "revisions": 3
   },
-  "chartUpdated": "2026-12-07T01:52:52.273463479Z",
+  "chartUpdated": "2026-12-07T01:52:52.273463Z",
   "charter": "是苏沐不是s马",
   "composer": "Fellsius",
   "created": "2026-11-28T02:36:04.273927Z",
@@ -22,14 +22,14 @@
   "name": "pure",
   "preview": "https://phira.5wyxi.com/files/9060acbf-910d-4c8b-95cb-c0578d04523a",
   "ranked": false,
-  "rating": 0.9154056,
-  "ratingCount": 139,
+  "rating": 0.9175217,
+  "ratingCount": 247,
   "reviewed": true,
   "stable": false,
   "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-07T01:52:52.273463479Z",
+  "updated": "2026-12-07T01:52:52.273463Z",
   "uploader": 1977226
 }

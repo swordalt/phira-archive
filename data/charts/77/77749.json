@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-07T21:45:35Z",
-    "lastChanged": "2026-12-08T07:36:43Z",
-    "revisions": 2
+    "lastChanged": "2026-12-11T03:19:12Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-09-11T13:39:42.884774Z",
   "charter": "L.vs.S",
@@ -22,14 +22,14 @@
   "name": "vs.VIGVANGS",
   "preview": "https://phira.5wyxi.com/files/86bbec0a-50ac-4865-8a0b-662fd00e9af3",
   "ranked": false,
-  "rating": 0.7482895,
-  "ratingCount": 0,
+  "rating": 0.8347695,
+  "ratingCount": 10,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "plain"
   ],
-  "updated": "2026-12-07T16:13:33.149472316Z",
+  "updated": "2026-12-07T16:13:33.149472Z",
   "uploader": 1256584
 }

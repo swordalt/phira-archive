@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-09-21T02:05:42Z",
-    "lastChanged": "2026-11-22T19:28:38Z",
-    "revisions": 3
+    "lastChanged": "2026-12-11T03:19:12Z",
+    "revisions": 4
   },
   "chartUpdated": "2024-02-12T08:06:11.923864Z",
   "charter": "Kassandana",
@@ -22,8 +22,8 @@
   "name": "ドーパミン",
   "preview": "https://phira.5wyxi.com/files/7eab6c77-726e-41f1-9ea1-e86896ef174e",
   "ranked": false,
-  "rating": 0.8556475,
-  "ratingCount": 65,
+  "rating": 0.85561556,
+  "ratingCount": 74,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -31,6 +31,6 @@
     "四指",
     "plain"
   ],
-  "updated": "2026-11-22T18:53:12.684087720Z",
+  "updated": "2026-11-22T18:53:12.684087Z",
   "uploader": 1443
 }

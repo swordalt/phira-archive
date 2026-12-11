@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-30T21:16:12Z",
-    "lastChanged": "2026-12-01T10:44:48Z",
-    "revisions": 2
+    "lastChanged": "2026-12-11T03:18:57Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-11-30T10:09:17.496119Z",
   "charter": "2462835",
@@ -22,14 +22,14 @@
   "name": "Time Machine",
   "preview": "https://phira.5wyxi.com/files/6d472ea3-7aca-4d70-a2f8-7b3815ca0bac",
   "ranked": false,
-  "rating": 0.9617641,
-  "ratingCount": 0,
+  "rating": 0.9592844,
+  "ratingCount": 6426,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-30T15:45:07.614635227Z",
+  "updated": "2026-11-30T15:45:07.614635Z",
   "uploader": 1498506
 }
