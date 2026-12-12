@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-11T20:44:11Z",
-    "lastChanged": "2026-12-11T20:44:11Z",
-    "revisions": 1
+    "lastChanged": "2026-12-12T10:58:54Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-09T07:23:00.789032Z",
   "charter": "The Everlasting CatZero",
@@ -22,8 +22,8 @@
   "name": "The Everlasting Guilty Crown",
   "preview": "https://phira.5wyxi.com/files/46f8c144-9ed6-46f0-889c-9abf908c86c6",
   "ranked": false,
-  "rating": 0.93387806,
-  "ratingCount": 69,
+  "rating": 0.91014725,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -33,6 +33,6 @@
     "EGOIST",
     "regular"
   ],
-  "updated": "2026-12-11T03:56:12.037865Z",
+  "updated": "2026-12-11T03:56:12.037865257Z",
   "uploader": 2647140
 }

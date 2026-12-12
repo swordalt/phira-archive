@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-11T20:44:11Z",
-    "lastChanged": "2026-12-11T20:44:11Z",
-    "revisions": 1
+    "lastChanged": "2026-12-12T10:58:54Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-11T06:05:17.760950Z",
   "charter": "时辰shars  蓝桉EucBlu",
@@ -22,14 +22,14 @@
   "name": "蝶",
   "preview": "https://phira.5wyxi.com/files/a8b707ee-b5dd-4de7-ae83-616891f6c8f0",
   "ranked": false,
-  "rating": 0.9396573,
-  "ratingCount": 170,
+  "rating": 0.9438765,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-11T09:49:52.518153Z",
+  "updated": "2026-12-11T09:49:52.518153505Z",
   "uploader": 727407
 }

@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-11T20:44:18Z",
-    "lastChanged": "2026-12-11T20:44:18Z",
-    "revisions": 1
+    "lastChanged": "2026-12-12T10:59:07Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-01T08:01:02.226796Z",
   "charter": "Rat10n",
@@ -22,14 +22,14 @@
   "name": "Tojita Sekai",
   "preview": "https://phira.5wyxi.com/files/a1dd23eb-b31a-483c-a38a-366380d04dee",
   "ranked": false,
-  "rating": 0.7482895,
-  "ratingCount": 1,
+  "rating": 0.90115595,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "plain"
   ],
-  "updated": "2026-12-11T16:46:26.395040Z",
+  "updated": "2026-12-11T16:46:26.395040010Z",
   "uploader": 24316
 }

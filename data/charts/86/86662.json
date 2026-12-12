@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-11T20:44:17Z",
-    "lastChanged": "2026-12-11T20:44:17Z",
-    "revisions": 1
+    "lastChanged": "2026-12-12T10:59:06Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-09T09:19:02.358060Z",
   "charter": "Jiuwenzi",
@@ -22,7 +22,7 @@
   "name": "VVelcome!!",
   "preview": "https://phira.5wyxi.com/files/bf8671a9-d4fa-4803-b50b-65ce32a789f3",
   "ranked": false,
-  "rating": null,
+  "rating": 0.8257282,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -30,6 +30,6 @@
   "tags": [
     "plain"
   ],
-  "updated": "2026-12-11T15:41:02.464144Z",
+  "updated": "2026-12-11T15:41:02.464144762Z",
   "uploader": 4620956
 }

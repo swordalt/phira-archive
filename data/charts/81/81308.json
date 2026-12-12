@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-11T20:44:12Z",
-    "lastChanged": "2026-12-11T20:44:12Z",
-    "revisions": 1
+    "lastChanged": "2026-12-12T10:58:55Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-10-17T08:39:29.270873Z",
   "charter": "Sylphy",
@@ -22,8 +22,8 @@
   "name": "MRS FCO (Original Mix)",
   "preview": "https://phira.5wyxi.com/files/79d3ed8b-e3de-4175-a5bd-5f277f25d672",
   "ranked": false,
-  "rating": 0.7482895,
-  "ratingCount": 1,
+  "rating": 0.86249906,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -34,6 +34,6 @@
     "手序",
     "regular"
   ],
-  "updated": "2026-12-11T16:46:53.479890Z",
+  "updated": "2026-12-11T16:46:53.479890939Z",
   "uploader": 1855550
 }
