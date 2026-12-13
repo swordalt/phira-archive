@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-11T03:18:57Z",
-    "lastChanged": "2026-12-11T03:18:57Z",
-    "revisions": 1
+    "lastChanged": "2026-12-13T02:46:29Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-10T11:32:04.890469Z",
   "charter": "AutinoBQ",
@@ -13,23 +13,23 @@
   "created": "2026-12-10T11:32:04.890469Z",
   "description": null,
   "difficulty": 14.8,
-  "file": "https://phira.5wyxi.com/files/3f4472e2-9650-4d0f-88b8-b601469d9a39",
+  "file": "https://phira.5wyxi.com/files/7f199812-02a1-49ec-a3b8-632655cca1e6",
   "hidden": false,
   "id": 86751,
-  "illustration": "https://phira.5wyxi.com/files/a30b0cdf-c7b8-44c7-a134-11acb630d199",
+  "illustration": "https://phira.5wyxi.com/files/37c4b402-8190-4f14-905a-0565164a5c59",
   "illustrator": "Uпkпоwп",
   "level": "IN Lv.14",
-  "name": "DEΜOΝ'S SΗOT",
-  "preview": "https://phira.5wyxi.com/files/f2ac2d8b-9307-4f0f-995c-0b631b74e11c",
+  "name": "DEMON'S SHOT",
+  "preview": "https://phira.5wyxi.com/files/3bda2f72-ca37-4949-8045-1c6fa391b34c",
   "ranked": false,
-  "rating": 0.95580477,
-  "ratingCount": 477,
+  "rating": 0.95064914,
+  "ratingCount": 2660,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-10T11:39:46.041895Z",
+  "updated": "2026-12-12T11:55:08.384195329Z",
   "uploader": 825
 }

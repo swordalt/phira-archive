@@ -1,14 +1,14 @@
 {
   "divisions": {
     "plain": {
-      "apiCount": 3430,
-      "archived": 3519,
-      "maxId": 86662
+      "apiCount": 3432,
+      "archived": 3521,
+      "maxId": 86729
     },
     "regular": {
-      "apiCount": 9818,
-      "archived": 10062,
-      "maxId": 86915
+      "apiCount": 9819,
+      "archived": 10066,
+      "maxId": 87024
     },
     "troll": {
       "apiCount": 548,
@@ -21,12 +21,12 @@
       "maxId": 79472
     }
   },
-  "generated": "2026-12-12T10:59:17Z",
-  "lastPoll": "2026-12-12T10:59:17Z",
+  "generated": "2026-12-13T02:46:45Z",
+  "lastPoll": "2026-12-13T02:46:45Z",
   "lastSweep": "2026-12-06T14:08:18Z",
   "localBackup": {
     "archived": 526,
     "lastImport": "2026-09-22T01:31:25Z"
   },
-  "totalCharts": 14944
+  "totalCharts": 14950
 }
