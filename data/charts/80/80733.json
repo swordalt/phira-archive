@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-13T17:26:10Z",
+    "lastChanged": "2026-12-13T17:26:10Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-10-10T13:32:15.988619Z",
+  "charter": "TTTrojan",
+  "composer": "FFFanwen",
+  "created": "2026-10-10T13:32:15.988619Z",
+  "description": "从生活而来，往生活而去。\r\n向前，或等候向前。\r\n“事在，人为”\r\n----------\r\nName: 深圳东\r\nLevel: Shenzhen Lv.15-崩溃\r\nComposer: FFFanwen\r\nCharter: TTTrojan\r\nTotalLines: 5\r\nTotalNotes: 2500\r\nTotalEvents: 11616\r\nTimeUsed: 74d05h\r\n----------",
+  "difficulty": 16.9,
+  "file": "https://phira.5wyxi.com/files/66219a0d-4831-4646-9146-488f6ee27c8d",
+  "hidden": false,
+  "id": 80733,
+  "illustration": "https://phira.5wyxi.com/files/e8a69ad9-c651-46e8-9e14-5e257446a17a",
+  "illustrator": "FFFanwen",
+  "level": "Shenzhen Lv.16",
+  "name": "深圳东",
+  "preview": "https://phira.5wyxi.com/files/bbf55a98-7e24-4bc4-869e-f853281cc46d",
+  "ranked": false,
+  "rating": 0.755949,
+  "ratingCount": 2,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-13T13:35:22.833096Z",
+  "uploader": 672668
+}

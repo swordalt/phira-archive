@@ -178,3 +178,17 @@
 {"changed": ["*new*"], "division": "plain", "event": "new", "id": 86729, "ts": "2026-12-13T02:46:40Z"}
 {"changed": ["*new*"], "division": "plain", "event": "new", "id": 85678, "ts": "2026-12-13T02:46:40Z"}
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 63105, "ts": "2026-12-13T02:46:41Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 87024, "ts": "2026-12-13T17:26:09Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 86986, "ts": "2026-12-13T17:26:09Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 86971, "ts": "2026-12-13T17:26:09Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 73097, "ts": "2026-12-13T17:26:10Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 80821, "ts": "2026-12-13T17:26:10Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85615, "ts": "2026-12-13T17:26:10Z"}
+{"changed": ["chartUpdated", "description", "difficulty", "file", "illustration", "illustrator", "preview", "updated"], "division": "regular", "event": "updated", "id": 65738, "ts": "2026-12-13T17:26:10Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 80733, "ts": "2026-12-13T17:26:10Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 84381, "ts": "2026-12-13T17:26:10Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 82374, "ts": "2026-12-13T17:26:10Z"}
+{"changed": ["*new*"], "division": "plain", "event": "new", "id": 87019, "ts": "2026-12-13T17:26:20Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 86729, "ts": "2026-12-13T17:26:20Z"}
+{"changed": ["*new*"], "division": "plain", "event": "new", "id": 85978, "ts": "2026-12-13T17:26:20Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 85678, "ts": "2026-12-13T17:26:20Z"}

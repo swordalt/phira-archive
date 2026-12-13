@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-13T17:26:10Z",
+    "lastChanged": "2026-12-13T17:26:10Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-10-28T10:36:10.000031Z",
+  "charter": "Daimeng",
+  "composer": "Silentroom/ゆうゆ",
+  "created": "2026-10-28T10:36:10.000031Z",
+  "description": null,
+  "difficulty": 14.0,
+  "file": "https://phira.5wyxi.com/files/20a987e5-9837-4fe9-9605-4397d4846733",
+  "hidden": false,
+  "id": 82374,
+  "illustration": "https://phira.5wyxi.com/files/fefcace4-9f06-46d1-a1fc-afbbc2235649",
+  "illustrator": "蟹江",
+  "level": "IN Lv.14",
+  "name": "In My Heart -discovered-",
+  "preview": "https://phira.5wyxi.com/files/4d81b737-2c9a-41ee-95a3-677b04063ab9",
+  "ranked": false,
+  "rating": 0.7670221,
+  "ratingCount": 7,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-13T08:51:47.094340Z",
+  "uploader": 2777
+}

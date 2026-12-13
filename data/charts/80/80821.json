@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-13T17:26:10Z",
+    "lastChanged": "2026-12-13T17:26:10Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-10-11T07:37:52.159965Z",
+  "charter": "希尔伯特",
+  "composer": "SOTUI & MIssionary",
+  "created": "2026-10-11T07:37:52.159965Z",
+  "description": "谱面由本人完成并上传",
+  "difficulty": 15.0,
+  "file": "https://phira.5wyxi.com/files/931ba8ef-5a40-4041-894f-06205faa6958",
+  "hidden": false,
+  "id": 80821,
+  "illustration": "https://phira.5wyxi.com/files/d96de446-e3b8-47c3-a2ab-d2dded658d6a",
+  "illustrator": "6XeNoN9",
+  "level": "IN  Lv.15",
+  "name": "About The Universe",
+  "preview": "https://phira.5wyxi.com/files/84feff22-d69c-4e45-a3df-1577784148bf",
+  "ranked": false,
+  "rating": 0.86412835,
+  "ratingCount": 9,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-13T15:10:33.970629Z",
+  "uploader": 1935040
+}
