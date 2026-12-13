@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-29T13:53:48Z",
-    "lastChanged": "2026-11-29T13:53:48Z",
-    "revisions": 1
+    "lastChanged": "2026-12-13T19:33:06Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-10-21T14:45:11.097489Z",
   "charter": "qsn273",
@@ -22,14 +22,14 @@
   "name": "Neurotoxin",
   "preview": "https://phira.5wyxi.com/files/b4483a12-dc66-42af-8779-46d15004fb1e",
   "ranked": false,
-  "rating": 0.7803841,
-  "ratingCount": 0,
+  "rating": 0.8969824,
+  "ratingCount": 79,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-29T12:41:40.991614110Z",
+  "updated": "2026-11-29T12:41:40.991614Z",
   "uploader": 1940576
 }

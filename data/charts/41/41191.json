@@ -4,10 +4,10 @@
       "plain"
     ],
     "firstSeen": "2026-09-21T02:06:21Z",
-    "lastChanged": "2026-11-19T03:15:36Z",
-    "revisions": 2
+    "lastChanged": "2026-12-13T19:34:12Z",
+    "revisions": 3
   },
-  "chartUpdated": "2026-11-19T01:37:17.988719424Z",
+  "chartUpdated": "2026-11-19T01:37:17.988719Z",
   "charter": "MiANTiao Garden",
   "composer": "Yooh",
   "created": "2025-07-08T13:55:04.697894Z",
@@ -22,8 +22,8 @@
   "name": "LiFE Garden",
   "preview": "https://phira.5wyxi.com/files/61d89b62-ca50-4859-9e80-6056157637d6",
   "ranked": false,
-  "rating": 0.9103894,
-  "ratingCount": 49,
+  "rating": 0.90903914,
+  "ratingCount": 51,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -32,6 +32,6 @@
     "双指",
     "plain"
   ],
-  "updated": "2026-11-19T01:37:17.988719424Z",
+  "updated": "2026-11-19T01:37:17.988719Z",
   "uploader": 30924
 }

@@ -4,10 +4,10 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:05:16Z",
-    "lastChanged": "2026-12-05T17:05:22Z",
-    "revisions": 4
+    "lastChanged": "2026-12-13T19:33:01Z",
+    "revisions": 5
   },
-  "chartUpdated": "2026-12-05T14:54:47.854466960Z",
+  "chartUpdated": "2026-12-05T14:54:47.854466Z",
   "charter": "NotTure1",
   "composer": "椒盐菠萝",
   "created": "2026-09-12T11:08:20.290593Z",
@@ -22,14 +22,14 @@
   "name": "游园地",
   "preview": "https://phira.5wyxi.com/files/35ce2194-46d9-4dd1-9d22-3095ba66a629",
   "ranked": false,
-  "rating": 0.92816556,
-  "ratingCount": 491,
+  "rating": 0.92444116,
+  "ratingCount": 579,
   "reviewed": true,
   "stable": false,
   "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-05T14:54:47.854466960Z",
+  "updated": "2026-12-05T14:54:47.854466Z",
   "uploader": 1813623
 }

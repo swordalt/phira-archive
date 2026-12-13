@@ -4,10 +4,10 @@
       "regular"
     ],
     "firstSeen": "2026-10-27T04:53:15Z",
-    "lastChanged": "2026-11-19T12:52:49Z",
-    "revisions": 3
+    "lastChanged": "2026-12-13T19:33:07Z",
+    "revisions": 4
   },
-  "chartUpdated": "2026-11-19T11:31:07.977278267Z",
+  "chartUpdated": "2026-11-19T11:31:07.977278Z",
   "charter": "SubDaimeng",
   "composer": "kasumi",
   "created": "2026-10-26T09:53:13.616324Z",
@@ -22,14 +22,14 @@
   "name": "director kasukasu puppy",
   "preview": "https://phira.5wyxi.com/files/c88fee8c-1781-4bcd-8e1b-b92595f174b5",
   "ranked": false,
-  "rating": 0.9161702,
-  "ratingCount": 127,
+  "rating": 0.9140031,
+  "ratingCount": 199,
   "reviewed": true,
   "stable": false,
   "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-19T11:31:07.977278267Z",
+  "updated": "2026-11-19T11:31:07.977278Z",
   "uploader": 2777
 }

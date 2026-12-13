@@ -192,3 +192,70 @@
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 86729, "ts": "2026-12-13T17:26:20Z"}
 {"changed": ["*new*"], "division": "plain", "event": "new", "id": 85978, "ts": "2026-12-13T17:26:20Z"}
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 85678, "ts": "2026-12-13T17:26:20Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 40300, "ts": "2026-12-13T19:31:18Z"}
+{"changed": ["chartUpdated", "updated"], "division": "regular", "event": "updated", "id": 43489, "ts": "2026-12-13T19:31:29Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 47900, "ts": "2026-12-13T19:31:47Z"}
+{"changed": ["reviewed", "stableRequest"], "division": "regular", "event": "updated", "id": 50179, "ts": "2026-12-13T19:31:57Z"}
+{"changed": ["chartUpdated", "updated"], "division": "regular", "event": "updated", "id": 53302, "ts": "2026-12-13T19:32:12Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 56150, "ts": "2026-12-13T19:32:23Z"}
+{"changed": ["reviewed", "stableRequest"], "division": "regular", "event": "updated", "id": 67168, "ts": "2026-12-13T19:32:45Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 67886, "ts": "2026-12-13T19:32:45Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 68390, "ts": "2026-12-13T19:32:46Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 69237, "ts": "2026-12-13T19:32:47Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 72137, "ts": "2026-12-13T19:32:52Z"}
+{"changed": ["reviewed", "stableRequest"], "division": "regular", "event": "updated", "id": 77340, "ts": "2026-12-13T19:32:59Z"}
+{"changed": ["chartUpdated", "updated"], "division": "regular", "event": "updated", "id": 77885, "ts": "2026-12-13T19:33:01Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 78429, "ts": "2026-12-13T19:33:02Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 78979, "ts": "2026-12-13T19:33:03Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 80007, "ts": "2026-12-13T19:33:04Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 80054, "ts": "2026-12-13T19:33:04Z"}
+{"changed": ["ranked", "reviewed", "stable", "stableRequest"], "division": "regular", "event": "updated", "id": 80564, "ts": "2026-12-13T19:33:05Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 80733, "ts": "2026-12-13T19:33:05Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 80821, "ts": "2026-12-13T19:33:05Z"}
+{"changed": ["chartUpdated", "updated"], "division": "regular", "event": "updated", "id": 81569, "ts": "2026-12-13T19:33:06Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 81722, "ts": "2026-12-13T19:33:06Z"}
+{"changed": ["chartUpdated", "updated"], "division": "regular", "event": "updated", "id": 82241, "ts": "2026-12-13T19:33:07Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 82374, "ts": "2026-12-13T19:33:07Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 82488, "ts": "2026-12-13T19:33:07Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 82739, "ts": "2026-12-13T19:33:08Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 83018, "ts": "2026-12-13T19:33:08Z"}
+{"changed": ["reviewed", "stableRequest"], "division": "regular", "event": "updated", "id": 83125, "ts": "2026-12-13T19:33:08Z"}
+{"changed": ["chartUpdated", "updated"], "division": "regular", "event": "updated", "id": 83693, "ts": "2026-12-13T19:33:08Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84216, "ts": "2026-12-13T19:33:08Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84256, "ts": "2026-12-13T19:33:08Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84292, "ts": "2026-12-13T19:33:08Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84375, "ts": "2026-12-13T19:33:08Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84381, "ts": "2026-12-13T19:33:08Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84416, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84535, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84574, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84610, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84647, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84651, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84676, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84736, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84763, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84862, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84886, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 84894, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["chartUpdated", "updated"], "division": "regular", "event": "updated", "id": 84907, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 85129, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 85215, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 85361, "ts": "2026-12-13T19:33:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 85406, "ts": "2026-12-13T19:33:10Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 85615, "ts": "2026-12-13T19:33:10Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 85696, "ts": "2026-12-13T19:33:10Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 85769, "ts": "2026-12-13T19:33:10Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 86971, "ts": "2026-12-13T19:33:11Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 86986, "ts": "2026-12-13T19:33:11Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 27737, "ts": "2026-12-13T19:33:53Z"}
+{"changed": ["chartUpdated", "updated"], "division": "plain", "event": "updated", "id": 35603, "ts": "2026-12-13T19:34:03Z"}
+{"changed": ["chartUpdated", "updated"], "division": "plain", "event": "updated", "id": 41191, "ts": "2026-12-13T19:34:12Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 41811, "ts": "2026-12-13T19:34:13Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 42757, "ts": "2026-12-13T19:34:15Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 47784, "ts": "2026-12-13T19:34:26Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 49273, "ts": "2026-12-13T19:34:29Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 83600, "ts": "2026-12-13T19:34:52Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 83781, "ts": "2026-12-13T19:34:52Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 85978, "ts": "2026-12-13T19:34:52Z"}
+{"changed": ["updated"], "division": "plain", "event": "updated", "id": 87019, "ts": "2026-12-13T19:34:52Z"}

@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-24T17:31:42Z",
-    "lastChanged": "2026-11-25T02:18:45Z",
-    "revisions": 2
+    "lastChanged": "2026-12-13T19:33:08Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-11-17T12:25:32.656340Z",
   "charter": "xingchen",
@@ -22,14 +22,14 @@
   "name": "Flash",
   "preview": "https://phira.5wyxi.com/files/d567da68-b365-40a6-a4d4-f7216a93271f",
   "ranked": false,
-  "rating": 0.871159,
-  "ratingCount": 0,
+  "rating": 0.9409449,
+  "ratingCount": 414,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-24T14:20:23.616463310Z",
+  "updated": "2026-11-24T14:20:23.616463Z",
   "uploader": 1477842
 }

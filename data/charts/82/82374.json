@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-13T17:26:10Z",
-    "lastChanged": "2026-12-13T17:26:10Z",
-    "revisions": 1
+    "lastChanged": "2026-12-13T19:33:07Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-10-28T10:36:10.000031Z",
   "charter": "Daimeng",
@@ -23,13 +23,13 @@
   "preview": "https://phira.5wyxi.com/files/4d81b737-2c9a-41ee-95a3-677b04063ab9",
   "ranked": false,
   "rating": 0.7670221,
-  "ratingCount": 7,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-13T08:51:47.094340Z",
+  "updated": "2026-12-13T08:51:47.094340719Z",
   "uploader": 2777
 }

@@ -4,10 +4,10 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:04:24Z",
-    "lastChanged": "2026-11-19T12:52:49Z",
-    "revisions": 4
+    "lastChanged": "2026-12-13T19:32:12Z",
+    "revisions": 5
   },
-  "chartUpdated": "2026-11-19T04:49:44.412412135Z",
+  "chartUpdated": "2026-11-19T04:49:44.412412Z",
   "charter": "pigeoX",
   "composer": "TeamGrimoire+あま猫",
   "created": "2026-02-24T05:38:25.558797Z",
@@ -22,14 +22,14 @@
   "name": "croiX",
   "preview": "https://phira.5wyxi.com/files/454e8362-f815-4677-9fbf-ff0b4eb68fa2",
   "ranked": false,
-  "rating": 0.92192674,
-  "ratingCount": 557,
+  "rating": 0.9223025,
+  "ratingCount": 624,
   "reviewed": true,
   "stable": false,
   "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-19T04:49:44.412412135Z",
+  "updated": "2026-11-19T04:49:44.412412Z",
   "uploader": 658108
 }

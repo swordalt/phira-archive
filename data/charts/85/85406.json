@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-29T13:53:55Z",
-    "lastChanged": "2026-11-29T13:53:55Z",
-    "revisions": 1
+    "lastChanged": "2026-12-13T19:33:10Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-28T06:03:21.919723Z",
   "charter": "Nyiou",
@@ -22,14 +22,14 @@
   "name": "Sargasso",
   "preview": "https://phira.5wyxi.com/files/3c3f49d8-05d2-48d9-8be7-bb45842ee646",
   "ranked": false,
-  "rating": 0.90277326,
-  "ratingCount": 0,
+  "rating": 0.9186202,
+  "ratingCount": 241,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-11-29T10:40:53.355680542Z",
+  "updated": "2026-11-29T10:40:53.355680Z",
   "uploader": 4445840
 }

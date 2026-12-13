@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-13T17:26:10Z",
-    "lastChanged": "2026-12-13T17:26:10Z",
-    "revisions": 1
+    "lastChanged": "2026-12-13T19:33:08Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-18T15:33:31.275017Z",
   "charter": "Red zavodili Stick figure",
@@ -23,7 +23,7 @@
   "preview": "https://phira.5wyxi.com/files/6e26e809-037a-48fa-9934-dc66772731c1",
   "ranked": false,
   "rating": 0.9052831,
-  "ratingCount": 19,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -32,6 +32,6 @@
     "Ruv",
     "regular"
   ],
-  "updated": "2026-12-13T13:34:53.055016Z",
+  "updated": "2026-12-13T13:34:53.055016096Z",
   "uploader": 812953
 }

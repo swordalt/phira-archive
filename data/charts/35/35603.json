@@ -4,10 +4,10 @@
       "plain"
     ],
     "firstSeen": "2026-09-21T02:06:11Z",
-    "lastChanged": "2026-11-19T03:15:36Z",
-    "revisions": 2
+    "lastChanged": "2026-12-13T19:34:03Z",
+    "revisions": 3
   },
-  "chartUpdated": "2026-11-19T01:35:57.887515521Z",
+  "chartUpdated": "2026-11-19T01:35:57.887515Z",
   "charter": "miantiao lose in the blue sky...",
   "composer": "Saikoro",
   "created": "2025-03-23T02:21:48.864829Z",
@@ -22,8 +22,8 @@
   "name": "far in the blue sky...",
   "preview": "https://phira.5wyxi.com/files/a4451d85-ebce-4d2a-b831-cfb8719ff4b3",
   "ranked": false,
-  "rating": 0.9304614,
-  "ratingCount": 78,
+  "rating": 0.936677,
+  "ratingCount": 95,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -33,6 +33,6 @@
     "5",
     "plain"
   ],
-  "updated": "2026-11-19T01:35:57.887515521Z",
+  "updated": "2026-11-19T01:35:57.887515Z",
   "uploader": 30924
 }

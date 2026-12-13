@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-13T17:26:10Z",
-    "lastChanged": "2026-12-13T17:26:10Z",
-    "revisions": 1
+    "lastChanged": "2026-12-13T19:33:05Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-10-10T13:32:15.988619Z",
   "charter": "TTTrojan",
@@ -23,13 +23,13 @@
   "preview": "https://phira.5wyxi.com/files/bbf55a98-7e24-4bc4-869e-f853281cc46d",
   "ranked": false,
   "rating": 0.755949,
-  "ratingCount": 2,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-13T13:35:22.833096Z",
+  "updated": "2026-12-13T13:35:22.833096444Z",
   "uploader": 672668
 }

@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-13T17:26:20Z",
-    "lastChanged": "2026-12-13T17:26:20Z",
-    "revisions": 1
+    "lastChanged": "2026-12-13T19:34:52Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-03T03:48:16.114259Z",
   "charter": "Taloid",
@@ -22,8 +22,8 @@
   "name": "Lost Requiem",
   "preview": "https://phira.5wyxi.com/files/05ac9d19-3b7d-4301-b9c3-45aab1418c23",
   "ranked": false,
-  "rating": 0.76758695,
-  "ratingCount": 2,
+  "rating": 0.79426795,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -31,6 +31,6 @@
     "",
     "plain"
   ],
-  "updated": "2026-12-13T09:35:39.232374Z",
+  "updated": "2026-12-13T09:35:39.232374782Z",
   "uploader": 7436
 }

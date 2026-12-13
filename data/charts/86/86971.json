@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-13T17:26:09Z",
-    "lastChanged": "2026-12-13T17:26:09Z",
-    "revisions": 1
+    "lastChanged": "2026-12-13T19:33:11Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-12T12:07:57.167991Z",
   "charter": "?????",
@@ -23,13 +23,13 @@
   "preview": "https://phira.5wyxi.com/files/170dd933-2fb8-4f13-a259-8573a55cd074",
   "ranked": false,
   "rating": 0.82797945,
-  "ratingCount": 35,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-13T08:53:40.206717Z",
+  "updated": "2026-12-13T08:53:40.206717589Z",
   "uploader": 1839450
 }

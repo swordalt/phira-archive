@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-13T17:26:09Z",
-    "lastChanged": "2026-12-13T17:26:09Z",
-    "revisions": 1
+    "lastChanged": "2026-12-13T19:33:11Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-12T13:00:46.021763Z",
   "charter": "兮梦",
@@ -22,14 +22,14 @@
   "name": "熄灭",
   "preview": "https://phira.5wyxi.com/files/1833ed0a-9bb0-4d8f-9a7e-152c834b21d9",
   "ranked": false,
-  "rating": 0.94719267,
-  "ratingCount": 1010,
+  "rating": 0.9466259,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-13T06:52:34.339441Z",
+  "updated": "2026-12-13T06:52:34.339441881Z",
   "uploader": 402067
 }
