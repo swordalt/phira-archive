@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-15T04:57:31Z",
+    "lastChanged": "2026-12-15T04:57:31Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-06T04:35:14.704614Z",
+  "charter": "Nyiou",
+  "composer": "Halv",
+  "created": "2026-12-06T04:35:14.704614Z",
+  "description": "B站 Nyiou0314\n十五譜，曲神活有，遂寫之owo\n\n定數：SP Lv.寸 (15.1)\n物量：900\nbpm : 200",
+  "difficulty": 15.100001,
+  "file": "https://phira.5wyxi.com/files/4036d6cd-abea-4aa9-be1a-e7216d2c2783",
+  "hidden": false,
+  "id": 86372,
+  "illustration": "https://phira.5wyxi.com/files/328741cf-3223-48bb-83f2-c3e3ac57370b",
+  "illustrator": "みやぴ",
+  "level": "SP Lv.寸",
+  "name": "Insane Defect",
+  "preview": "https://phira.5wyxi.com/files/08d86930-300e-43a1-961e-548858776223",
+  "ranked": false,
+  "rating": 0.81567323,
+  "ratingCount": 4,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-15T03:07:54.899234Z",
+  "uploader": 4445840
+}
