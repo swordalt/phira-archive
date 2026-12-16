@@ -4,32 +4,32 @@
       "regular"
     ],
     "firstSeen": "2026-12-13T02:46:29Z",
-    "lastChanged": "2026-12-13T02:46:29Z",
-    "revisions": 1
+    "lastChanged": "2026-12-16T01:02:42Z",
+    "revisions": 2
   },
-  "chartUpdated": "2026-12-12T15:19:26.098341Z",
+  "chartUpdated": "2026-12-15T12:17:45.445715090Z",
   "charter": "いいーんか！",
   "composer": "celtix / Lunabitt.",
   "created": "2026-12-12T15:19:26.098341Z",
-  "description": "BV1NpCEzpEpd 谱师本人上传",
+  "description": "BV1NpCEzpEpd 谱师本人上传\n12.15更新谱面\n清榜致歉",
   "difficulty": 15.0,
-  "file": "https://phira.5wyxi.com/files/60d4bfbe-7a78-40f1-b737-b1700ee93d00",
+  "file": "https://phira.5wyxi.com/files/3e6d6546-16d2-477c-a5b1-e8db0791fa67",
   "hidden": false,
   "id": 87005,
-  "illustration": "https://phira.5wyxi.com/files/3ddf4f91-4e50-4eeb-ab9f-efe29b7a456a",
+  "illustration": "https://phira.5wyxi.com/files/f4ecdb41-9526-4f2e-8ee5-e0940253f8c5",
   "illustrator": "",
   "level": "IN Lv.15",
   "name": "ふりーだむ！",
-  "preview": "https://phira.5wyxi.com/files/c08166b4-eb1b-4e98-8aa0-e91a1e898b21",
+  "preview": "https://phira.5wyxi.com/files/69e16d6f-d204-4a57-96e9-e775d87a80ed",
   "ranked": false,
-  "rating": 0.9502821,
-  "ratingCount": 0,
-  "reviewed": false,
+  "rating": 0.9396836,
+  "ratingCount": 82,
+  "reviewed": true,
   "stable": false,
   "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-12T16:11:53.792855Z",
+  "updated": "2026-12-15T12:17:45.445715090Z",
   "uploader": 1075789
 }

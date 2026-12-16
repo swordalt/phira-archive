@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-15T04:57:31Z",
-    "lastChanged": "2026-12-15T04:57:31Z",
-    "revisions": 1
+    "lastChanged": "2026-12-16T01:02:43Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-06T04:35:14.704614Z",
   "charter": "Nyiou",
@@ -22,14 +22,14 @@
   "name": "Insane Defect",
   "preview": "https://phira.5wyxi.com/files/08d86930-300e-43a1-961e-548858776223",
   "ranked": false,
-  "rating": 0.81567323,
-  "ratingCount": 4,
+  "rating": 0.9029955,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-15T03:07:54.899234Z",
+  "updated": "2026-12-15T03:07:54.899234976Z",
   "uploader": 4445840
 }

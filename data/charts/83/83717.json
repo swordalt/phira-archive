@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-15T04:57:38Z",
-    "lastChanged": "2026-12-15T04:57:38Z",
-    "revisions": 1
+    "lastChanged": "2026-12-16T01:02:51Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-13T05:20:32.093458Z",
   "charter": "狗胜",
@@ -22,7 +22,7 @@
   "name": "⭐Duplicity Shade",
   "preview": "https://phira.5wyxi.com/files/16e33b20-45ac-41be-b377-db1f754b35aa",
   "ranked": false,
-  "rating": null,
+  "rating": 0.6796567,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -30,6 +30,6 @@
   "tags": [
     "plain"
   ],
-  "updated": "2026-12-15T03:05:57.979634Z",
+  "updated": "2026-12-15T03:05:57.979634464Z",
   "uploader": 2360752
 }

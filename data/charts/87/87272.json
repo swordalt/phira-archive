@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-16T01:02:42Z",
+    "lastChanged": "2026-12-16T01:02:42Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-15T10:14:15.851540Z",
+  "charter": "RyvoX",
+  "composer": "ARVII",
+  "created": "2026-12-15T10:14:15.851540Z",
+  "description": "新人初谱，可能做的不太好，稍微带点初见杀\n若发布游玩视频需标明谱师＠RyvoX",
+  "difficulty": 14.0,
+  "file": "https://phira.5wyxi.com/files/a516424a-9894-4920-b628-f3b9b0ae9f0f",
+  "hidden": false,
+  "id": 87272,
+  "illustration": "https://phira.5wyxi.com/files/9d9d38f1-050f-4099-9538-2913c671edff",
+  "illustrator": "ARVII",
+  "level": "IN Lv.14",
+  "name": "Fade Into You",
+  "preview": "https://phira.5wyxi.com/files/580f14ee-bd2a-4b3f-97e7-5ee58e799f07",
+  "ranked": false,
+  "rating": 0.83901733,
+  "ratingCount": 13,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-15T11:57:35.585045Z",
+  "uploader": 117413
+}

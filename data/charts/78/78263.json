@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-15T04:57:31Z",
-    "lastChanged": "2026-12-15T04:57:31Z",
-    "revisions": 1
+    "lastChanged": "2026-12-16T01:02:43Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-09-16T22:28:46.935945Z",
   "charter": "RUI",
@@ -22,14 +22,14 @@
   "name": "Speculation",
   "preview": "https://phira.5wyxi.com/files/19d6a106-0c87-4d17-a3c7-d125c9d2acc7",
   "ranked": false,
-  "rating": 0.7107579,
-  "ratingCount": 3,
+  "rating": 0.7759113,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-15T02:49:06.165295Z",
+  "updated": "2026-12-15T02:49:06.165295907Z",
   "uploader": 621973
 }

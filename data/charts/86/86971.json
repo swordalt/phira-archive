@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-13T17:26:09Z",
-    "lastChanged": "2026-12-13T19:33:11Z",
-    "revisions": 2
+    "lastChanged": "2026-12-16T01:02:42Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-12-12T12:07:57.167991Z",
   "charter": "?????",
@@ -22,14 +22,14 @@
   "name": "Pierrot Fixer",
   "preview": "https://phira.5wyxi.com/files/170dd933-2fb8-4f13-a259-8573a55cd074",
   "ranked": false,
-  "rating": 0.82797945,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.8292893,
+  "ratingCount": 59,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-13T08:53:40.206717589Z",
+  "updated": "2026-12-13T08:53:40.206717Z",
   "uploader": 1839450
 }

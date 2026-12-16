@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-16T01:02:43Z",
+    "lastChanged": "2026-12-16T01:02:43Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-11-19T03:14:23.315248Z",
+  "charter": "千代IMAS",
+  "composer": "ARForest",
+  "created": "2026-11-19T03:14:23.315248Z",
+  "description": "总事件：4308\nnote：875\ncombo：875\n用时：9小时21分钟\n实际：4天左右\n其实很早就想写，最近才找到时间。刚好卡上phi侧追加at的时间。\n主要是看看特效啥的能不能押上，配置......\n谁能教我写多指谱啊。。。。。。配置还是太随心了。\n\n感谢游玩",
+  "difficulty": 17.1,
+  "file": "https://phira.5wyxi.com/files/3b9115bb-3237-4aa9-9780-17ae4016d4bd",
+  "hidden": false,
+  "id": 84410,
+  "illustration": "https://phira.5wyxi.com/files/0fdd5251-970e-4b8d-adf4-ca2b03432167",
+  "illustrator": "Mechari(青鸟modified)",
+  "level": "AT  Lv.17",
+  "name": "Inverted World",
+  "preview": "https://phira.5wyxi.com/files/4965e801-d5f0-47aa-afa4-b54a0ba9dec8",
+  "ranked": false,
+  "rating": null,
+  "ratingCount": 0,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-16T00:57:15.054770Z",
+  "uploader": 1318950
+}

@@ -1,0 +1,38 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-16T01:02:43Z",
+    "lastChanged": "2026-12-16T01:02:43Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-11-28T10:58:53.160623Z",
+  "charter": "CEL ~ RYN.",
+  "composer": "DJ Raisei / Setca. / nayuta.",
+  "created": "2026-11-28T10:58:53.160623Z",
+  "description": "谱师本人上传\n曲名:うたかたのせかいで\n曲师:DJ Raisei / Setca. / nayuta\n谱师:CEL·RYN-\nBPM:216\nLength:2min42s\n--------------\n比较满意的配置\n这个是重新传的一版 修改了一点地方和bug\n中间段的倒打长条建议手指全按在屏幕上\n谢谢游玩",
+  "difficulty": 18.400002,
+  "file": "https://phira.5wyxi.com/files/335b9a45-7e89-412e-b856-d5af75fd5354",
+  "hidden": false,
+  "id": 85462,
+  "illustration": "https://phira.5wyxi.com/files/55b00447-1284-4673-9d4e-546746078c63",
+  "illustrator": "SEGA（Modified by XRET_CHR）",
+  "level": "AT Lv.18",
+  "name": "うたかたのせかいで ",
+  "preview": "https://phira.5wyxi.com/files/74d7d897-123d-48b9-95e5-f3881e12598e",
+  "ranked": false,
+  "rating": 0.74613625,
+  "ratingCount": 3,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "高难",
+    "键盘",
+    "AT18",
+    "regular"
+  ],
+  "updated": "2026-12-15T15:41:18.060545Z",
+  "uploader": 253256
+}

@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-13T17:26:10Z",
-    "lastChanged": "2026-12-13T19:33:05Z",
-    "revisions": 2
+    "lastChanged": "2026-12-16T01:02:43Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-10-10T13:32:15.988619Z",
   "charter": "TTTrojan",
@@ -22,14 +22,14 @@
   "name": "深圳东",
   "preview": "https://phira.5wyxi.com/files/bbf55a98-7e24-4bc4-869e-f853281cc46d",
   "ranked": false,
-  "rating": 0.755949,
-  "ratingCount": 0,
+  "rating": 0.85561484,
+  "ratingCount": 17,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-13T13:35:22.833096444Z",
+  "updated": "2026-12-13T13:35:22.833096Z",
   "uploader": 672668
 }

@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-15T04:57:29Z",
-    "lastChanged": "2026-12-15T04:57:29Z",
-    "revisions": 1
+    "lastChanged": "2026-12-16T01:02:43Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-06T04:39:54.181012Z",
   "charter": "Nyiou",
@@ -22,14 +22,14 @@
   "name": "Insane Defect (2k25 update)",
   "preview": "https://phira.5wyxi.com/files/a46548bf-d29a-4f10-93ba-4497730458a4",
   "ranked": false,
-  "rating": 0.840337,
-  "ratingCount": 6,
+  "rating": 0.94739187,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-15T03:09:47.331342Z",
+  "updated": "2026-12-15T03:09:47.331342914Z",
   "uploader": 4445840
 }
