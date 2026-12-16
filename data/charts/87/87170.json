@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-16T01:02:42Z",
-    "lastChanged": "2026-12-16T01:02:42Z",
-    "revisions": 1
+    "lastChanged": "2026-12-16T12:17:46Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-13T15:57:50.068079Z",
   "charter": "芦蒿和雨",
@@ -22,8 +22,8 @@
   "name": "Please Don't Go",
   "preview": "https://phira.5wyxi.com/files/aff0ca25-a2e3-43a9-8903-cdc39ee65b8b",
   "ranked": false,
-  "rating": 0.8852596,
-  "ratingCount": 73,
+  "rating": 0.912463,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -33,6 +33,6 @@
     "Go",
     "regular"
   ],
-  "updated": "2026-12-15T11:57:16.289639Z",
+  "updated": "2026-12-15T11:57:16.289639668Z",
   "uploader": 2424122
 }

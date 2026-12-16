@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-16T01:02:43Z",
-    "lastChanged": "2026-12-16T01:02:43Z",
-    "revisions": 1
+    "lastChanged": "2026-12-16T12:17:46Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-19T03:14:23.315248Z",
   "charter": "千代IMAS",
@@ -22,7 +22,7 @@
   "name": "Inverted World",
   "preview": "https://phira.5wyxi.com/files/4965e801-d5f0-47aa-afa4-b54a0ba9dec8",
   "ranked": false,
-  "rating": null,
+  "rating": 0.8330345,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -30,6 +30,6 @@
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-16T00:57:15.054770Z",
+  "updated": "2026-12-16T00:57:15.054770662Z",
   "uploader": 1318950
 }
