@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-17T16:28:03Z",
-    "lastChanged": "2026-12-17T16:28:03Z",
-    "revisions": 1
+    "lastChanged": "2026-12-17T21:08:14Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-20T05:47:12.622752Z",
   "charter": "億を追う",
@@ -22,7 +22,7 @@
   "name": "Experienced Not Slackers(骨镌霜痕,心火长明)",
   "preview": "https://phira.5wyxi.com/files/bb4108ec-b3b3-4c0d-8f50-ab73fa3fa521",
   "ranked": false,
-  "rating": null,
+  "rating": 0.85341805,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -30,6 +30,6 @@
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-17T16:16:55.231012Z",
+  "updated": "2026-12-17T16:16:55.231012789Z",
   "uploader": 1689432
 }
