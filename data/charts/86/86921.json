@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-17T09:38:26Z",
-    "lastChanged": "2026-12-17T09:38:26Z",
-    "revisions": 1
+    "lastChanged": "2026-12-17T16:28:07Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-12T08:01:42.372065Z",
   "charter": "Future_1",
@@ -22,7 +22,7 @@
   "name": "GO BACK 2 YOUR RAVE（Cranky Remix）",
   "preview": "https://phira.5wyxi.com/files/3f9a754c-56ed-4df6-917a-9a360e2c9a35",
   "ranked": false,
-  "rating": null,
+  "rating": 0.80656886,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -31,6 +31,6 @@
     "切",
     "plain"
   ],
-  "updated": "2026-12-17T05:30:27.898198Z",
+  "updated": "2026-12-17T05:30:27.898198048Z",
   "uploader": 57017
 }
