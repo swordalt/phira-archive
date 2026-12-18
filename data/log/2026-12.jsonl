@@ -303,3 +303,4 @@
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 86965, "ts": "2026-12-17T21:08:17Z"}
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 85174, "ts": "2026-12-17T21:08:17Z"}
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 74680, "ts": "2026-12-17T21:08:18Z"}
+{"changed": ["chartUpdated", "file", "illustration", "preview", "updated"], "division": "regular", "event": "updated", "id": 84907, "ts": "2026-12-18T08:03:17Z"}
