@@ -1,12 +1,12 @@
 {
   "divisions": {
     "plain": {
-      "apiCount": 3431,
+      "apiCount": 3430,
       "archived": 3528,
       "maxId": 87019
     },
     "regular": {
-      "apiCount": 9833,
+      "apiCount": 9831,
       "archived": 10091,
       "maxId": 87334
     },
@@ -21,8 +21,8 @@
       "maxId": 79472
     }
   },
-  "generated": "2026-12-18T08:03:24Z",
-  "lastPoll": "2026-12-18T08:03:24Z",
+  "generated": "2026-12-18T14:56:31Z",
+  "lastPoll": "2026-12-18T14:56:31Z",
   "lastSweep": "2026-12-13T19:34:57Z",
   "localBackup": {
     "archived": 526,
