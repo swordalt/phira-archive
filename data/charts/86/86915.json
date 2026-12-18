@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-12T10:58:54Z",
-    "lastChanged": "2026-12-12T10:58:54Z",
-    "revisions": 1
+    "lastChanged": "2026-12-18T19:41:41Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-12T07:08:36.872490Z",
   "charter": "Con::versE",
@@ -21,12 +21,12 @@
   "level": "Δ",
   "name": "Con::neC",
   "preview": "https://phira.5wyxi.com/files/6a9f0cb1-45b8-4428-9bd5-28fe18138e61",
-  "ranked": false,
-  "rating": 0.8966585,
-  "ratingCount": 8,
-  "reviewed": false,
-  "stable": false,
-  "stableRequest": true,
+  "ranked": true,
+  "rating": 0.9463666,
+  "ratingCount": 153,
+  "reviewed": true,
+  "stable": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],

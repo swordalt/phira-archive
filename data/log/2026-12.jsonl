@@ -305,3 +305,5 @@
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 74680, "ts": "2026-12-17T21:08:18Z"}
 {"changed": ["chartUpdated", "file", "illustration", "preview", "updated"], "division": "regular", "event": "updated", "id": 84907, "ts": "2026-12-18T08:03:17Z"}
 {"changed": ["difficulty", "file", "illustration", "level", "preview", "reviewed", "updated"], "division": "regular", "event": "updated", "id": 87016, "ts": "2026-12-18T14:56:16Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 87471, "ts": "2026-12-18T19:41:41Z"}
+{"changed": ["ranked", "reviewed", "stable", "stableRequest"], "division": "regular", "event": "updated", "id": 86915, "ts": "2026-12-18T19:41:41Z"}
