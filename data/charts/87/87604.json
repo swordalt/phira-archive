@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-19T10:39:46Z",
-    "lastChanged": "2026-12-19T15:50:12Z",
-    "revisions": 2
+    "lastChanged": "2026-12-19T19:45:08Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-12-19T07:29:39.057023Z",
   "charter": "软雪Reaser",
@@ -22,14 +22,14 @@
   "name": "Teeth",
   "preview": "https://phira.5wyxi.com/files/c9ebae75-7316-4f97-ab65-1f4059749dec",
   "ranked": false,
-  "rating": 0.9301923,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.9327883,
+  "ratingCount": 469,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-19T07:53:21.516391671Z",
+  "updated": "2026-12-19T07:53:21.516391Z",
   "uploader": 1267792
 }
