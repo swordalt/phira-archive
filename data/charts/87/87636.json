@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-19T10:39:46Z",
-    "lastChanged": "2026-12-19T10:39:46Z",
-    "revisions": 1
+    "lastChanged": "2026-12-19T15:50:12Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-19T09:58:59.102740Z",
   "charter": "EtherealDread",
@@ -22,14 +22,14 @@
   "name": "Silentphobia",
   "preview": "https://phira.5wyxi.com/files/7dc8fc7d-99d5-4678-93f3-a8d3ea4b4a59",
   "ranked": false,
-  "rating": 0.7803841,
-  "ratingCount": 2,
+  "rating": 0.87766457,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-19T10:02:38.485062Z",
+  "updated": "2026-12-19T10:02:38.485062850Z",
   "uploader": 435853
 }
