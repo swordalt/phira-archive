@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-20T19:15:29Z",
-    "lastChanged": "2026-12-20T19:15:29Z",
-    "revisions": 1
+    "lastChanged": "2026-12-20T23:25:17Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-18T10:29:22.653029Z",
   "charter": "冷影",
@@ -22,8 +22,8 @@
   "name": "雨爱（remix）",
   "preview": "https://phira.5wyxi.com/files/a5871642-eb54-4b27-ace7-0fad8c532bdf",
   "ranked": false,
-  "rating": 0.8678234,
-  "ratingCount": 7,
+  "rating": 0.85873795,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -31,6 +31,6 @@
     "4k",
     "plain"
   ],
-  "updated": "2026-12-20T15:59:31.353475Z",
+  "updated": "2026-12-20T15:59:31.353475579Z",
   "uploader": 4623920
 }
