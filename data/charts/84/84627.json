@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-21T17:22:53Z",
-    "lastChanged": "2026-11-21T17:22:53Z",
-    "revisions": 1
+    "lastChanged": "2026-12-20T10:30:26Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-21T04:36:44.821768Z",
   "charter": "OURSTORY://NEVER_ENDS",
@@ -22,11 +22,11 @@
   "name": "SEISHUN://NO_HACKlNG",
   "preview": "https://phira.5wyxi.com/files/fc150ad3-a2d0-4a7f-a50f-a139ce264fef",
   "ranked": false,
-  "rating": 0.9458856,
-  "ratingCount": 0,
-  "reviewed": false,
+  "rating": 0.9701279,
+  "ratingCount": 620,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],

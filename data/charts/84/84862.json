@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-26T15:01:32Z",
-    "lastChanged": "2026-12-13T19:33:09Z",
-    "revisions": 3
+    "lastChanged": "2026-12-20T10:30:27Z",
+    "revisions": 4
   },
   "chartUpdated": "2026-11-22T08:30:41.884474Z",
   "charter": "Kinin",
@@ -22,11 +22,11 @@
   "name": "Luminaria",
   "preview": "https://phira.5wyxi.com/files/cff868e0-f43b-4ec9-bba9-82134fc9dc2b",
   "ranked": false,
-  "rating": 0.9096244,
-  "ratingCount": 219,
-  "reviewed": true,
+  "rating": 0.90983415,
+  "ratingCount": 245,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],

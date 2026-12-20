@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:05:12Z",
-    "lastChanged": "2026-11-22T12:59:11Z",
-    "revisions": 2
+    "lastChanged": "2026-12-20T10:30:02Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-08-24T06:40:02.695313Z",
   "charter": "tikkit",
@@ -22,11 +22,11 @@
   "name": "The Decisive Hour",
   "preview": "https://phira.5wyxi.com/files/9b70d064-30a5-4ad2-81b5-c3265e00f2ba",
   "ranked": false,
-  "rating": 0.9398194,
-  "ratingCount": 587,
-  "reviewed": true,
+  "rating": 0.940635,
+  "ratingCount": 638,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
