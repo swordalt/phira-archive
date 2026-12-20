@@ -324,3 +324,7 @@
 {"changed": ["reviewed", "stableRequest", "updated"], "division": "regular", "event": "updated", "id": 87604, "ts": "2026-12-19T19:45:08Z"}
 {"changed": ["updated"], "division": "regular", "event": "updated", "id": 87555, "ts": "2026-12-19T19:45:08Z"}
 {"changed": ["updated"], "division": "regular", "event": "updated", "id": 87691, "ts": "2026-12-19T22:57:03Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 87748, "ts": "2026-12-20T07:56:22Z"}
+{"changed": ["chartUpdated", "file", "illustration", "preview", "updated"], "division": "regular", "event": "updated", "id": 87636, "ts": "2026-12-20T07:56:22Z"}
+{"changed": ["*new*"], "division": "plain", "event": "new", "id": 87755, "ts": "2026-12-20T07:56:29Z"}
+{"changed": ["*new*"], "division": "plain", "event": "new", "id": 87751, "ts": "2026-12-20T07:56:29Z"}
