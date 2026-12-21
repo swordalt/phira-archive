@@ -6,8 +6,8 @@
       "maxId": 87755
     },
     "regular": {
-      "apiCount": 9838,
-      "archived": 10105,
+      "apiCount": 9839,
+      "archived": 10107,
       "maxId": 87858
     },
     "troll": {
@@ -21,12 +21,12 @@
       "maxId": 79472
     }
   },
-  "generated": "2026-12-21T14:56:48Z",
-  "lastPoll": "2026-12-21T14:56:48Z",
+  "generated": "2026-12-21T22:31:22Z",
+  "lastPoll": "2026-12-21T22:31:22Z",
   "lastSweep": "2026-12-20T10:33:53Z",
   "localBackup": {
     "archived": 526,
     "lastImport": "2026-09-22T01:31:25Z"
   },
-  "totalCharts": 15001
+  "totalCharts": 15003
 }

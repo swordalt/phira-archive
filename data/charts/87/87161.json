@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-21T22:31:14Z",
+    "lastChanged": "2026-12-21T22:31:14Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-13T14:35:31.272352Z",
+  "charter": "Massive Charters",
+  "composer": "Ben Raf",
+  "created": "2026-12-13T14:35:31.272352Z",
+  "description": null,
+  "difficulty": 15.0,
+  "file": "https://phira.5wyxi.com/files/50471313-e71f-43ca-b8eb-d2c18bc70823",
+  "hidden": false,
+  "id": 87161,
+  "illustration": "https://phira.5wyxi.com/files/9beb864f-7bf1-441a-96a8-ae4db23fd803",
+  "illustrator": "Sim Tower",
+  "level": "IN Lv.15",
+  "name": "Identifier",
+  "preview": "https://phira.5wyxi.com/files/99890e7e-e644-4229-b341-7bd5101cda56",
+  "ranked": false,
+  "rating": 0.80656886,
+  "ratingCount": 0,
+  "reviewed": false,
+  "stable": false,
+  "stableRequest": true,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-21T15:53:32.879285Z",
+  "uploader": 3358960
+}

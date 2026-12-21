@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-21T14:56:34Z",
-    "lastChanged": "2026-12-21T14:56:34Z",
-    "revisions": 1
+    "lastChanged": "2026-12-21T22:31:14Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-09-09T13:58:15.104254Z",
   "charter": "Segnaro",
@@ -22,14 +22,14 @@
   "name": "Ragnarok",
   "preview": "https://phira.5wyxi.com/files/27406c6e-033f-477f-bf16-76b87752d88b",
   "ranked": false,
-  "rating": 0.7922038,
-  "ratingCount": 5,
+  "rating": 0.7711322,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-21T13:36:13.169300Z",
+  "updated": "2026-12-21T13:36:13.169300012Z",
   "uploader": 1990151
 }
