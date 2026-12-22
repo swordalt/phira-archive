@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-22T11:23:45Z",
-    "lastChanged": "2026-12-22T11:23:45Z",
-    "revisions": 1
+    "lastChanged": "2026-12-22T19:12:00Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-20T09:23:44.525452Z",
   "charter": "7poLoyo vs. AS Val",
@@ -22,8 +22,8 @@
   "name": "蒼天",
   "preview": "https://phira.5wyxi.com/files/b910f00e-1a73-4a9b-98c1-b50de6faef0b",
   "ranked": false,
-  "rating": 0.80552316,
-  "ratingCount": 3,
+  "rating": 0.8767727,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -32,6 +32,6 @@
     "at18",
     "regular"
   ],
-  "updated": "2026-12-22T04:30:56.473616Z",
+  "updated": "2026-12-22T04:30:56.473616020Z",
   "uploader": 6630
 }

@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "plain"
+    ],
+    "firstSeen": "2026-12-22T19:12:06Z",
+    "lastChanged": "2026-12-22T19:12:06Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-22T11:31:42.582471Z",
+  "charter": "Rakio",
+  "composer": "ADA",
+  "created": "2026-12-22T11:31:42.582471Z",
+  "description": null,
+  "difficulty": 16.0,
+  "file": "https://phira.5wyxi.com/files/f85e9bb6-ef86-420b-84ac-2c2c81628ebc",
+  "hidden": false,
+  "id": 87947,
+  "illustration": "https://phira.5wyxi.com/files/53dd2c93-9e3b-4747-9463-eac160eeb8ce",
+  "illustrator": "Orzmic",
+  "level": "IN Lv.16",
+  "name": "Forbidden Area",
+  "preview": "https://phira.5wyxi.com/files/1b5e7203-2dba-47d1-96be-e6a187b14409",
+  "ranked": false,
+  "rating": 0.77245694,
+  "ratingCount": 3,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "plain"
+  ],
+  "updated": "2026-12-22T15:14:40.190275Z",
+  "uploader": 4571581
+}
