@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-22T19:12:06Z",
-    "lastChanged": "2026-12-22T19:12:06Z",
-    "revisions": 1
+    "lastChanged": "2026-12-23T00:22:53Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-22T11:31:42.582471Z",
   "charter": "Rakio",
@@ -23,13 +23,13 @@
   "preview": "https://phira.5wyxi.com/files/1b5e7203-2dba-47d1-96be-e6a187b14409",
   "ranked": false,
   "rating": 0.77245694,
-  "ratingCount": 3,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "plain"
   ],
-  "updated": "2026-12-22T15:14:40.190275Z",
+  "updated": "2026-12-22T15:14:40.190275802Z",
   "uploader": 4571581
 }
