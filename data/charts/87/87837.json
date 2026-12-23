@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-23T15:42:27Z",
-    "lastChanged": "2026-12-23T15:42:27Z",
-    "revisions": 1
+    "lastChanged": "2026-12-23T21:15:02Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-20T14:29:47.074509Z",
   "charter": "SHS",
@@ -22,14 +22,14 @@
   "name": "Ars",
   "preview": "https://phira.5wyxi.com/files/ba103821-729c-40af-9d62-4551947559e4",
   "ranked": false,
-  "rating": 0.8985903,
-  "ratingCount": 21,
+  "rating": 0.9039638,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-23T12:39:09.851701Z",
+  "updated": "2026-12-23T12:39:09.851701593Z",
   "uploader": 1487585
 }

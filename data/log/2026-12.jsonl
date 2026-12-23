@@ -371,3 +371,6 @@
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 87837, "ts": "2026-12-23T15:42:27Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 85271, "ts": "2026-12-23T15:42:28Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 83785, "ts": "2026-12-23T15:42:28Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 87837, "ts": "2026-12-23T21:15:02Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 85271, "ts": "2026-12-23T21:15:03Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 83785, "ts": "2026-12-23T21:15:03Z"}
