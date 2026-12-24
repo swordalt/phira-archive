@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-24T10:07:28Z",
+    "lastChanged": "2026-12-24T10:07:28Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-23T03:18:46.453459Z",
+  "charter": "ownenr",
+  "composer": "EBIMAYO",
+  "created": "2026-12-23T03:18:46.453459Z",
+  "description": "谱师:ownenr（AFOUG）\n可能有还原BGA的成分？\n（你怎么每次写谱都要还原BGA :)",
+  "difficulty": 15.0,
+  "file": "https://phira.5wyxi.com/files/29e20ece-84a0-4789-a26d-1f170ee8e245",
+  "hidden": false,
+  "id": 87982,
+  "illustration": "https://phira.5wyxi.com/files/04a1094a-3208-4dee-a2a6-2d05596e7ae2",
+  "illustrator": "EBIMAYO",
+  "level": "IN Lv.15",
+  "name": "GOODWORLD",
+  "preview": "https://phira.5wyxi.com/files/6ede2f39-7e49-4d18-bc22-95663223ff24",
+  "ranked": false,
+  "rating": 0.78993386,
+  "ratingCount": 11,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-24T06:00:52.094658Z",
+  "uploader": 1363988
+}

@@ -4,26 +4,26 @@
       "regular"
     ],
     "firstSeen": "2026-12-23T15:42:27Z",
-    "lastChanged": "2026-12-23T15:42:27Z",
-    "revisions": 1
+    "lastChanged": "2026-12-24T10:07:28Z",
+    "revisions": 2
   },
-  "chartUpdated": "2026-12-21T06:14:03.194530Z",
+  "chartUpdated": "2026-12-24T02:53:09.191182304Z",
   "charter": "RinFall (decorated by xixu&STORM)",
   "composer": "CS4W",
   "created": "2026-12-21T06:14:03.194530Z",
   "description": "感谢@Necrologist#977148 (表演师)和@SL⑥-RinFall#558 (配置师)的合作与帮助！\n本谱面作为第四届圣杯战争比赛表演赛圈谱面登场，难度极大，正式赛中需各位选手在phira侧达到某一成就后才可供选取！\n比赛群1125367727，比赛采用rks分组形式，确保每个实力段的人都有机会冲刺圣杯奖励！欢迎各位大蛇前来支持！\n另外附注个人手刹悬赏：凭借手刹证明可以找我(无水之溪旭)个人领取48.7r奖励！(不过真的有人类能做到这个吗OAO)",
   "difficulty": 18.0,
-  "file": "https://phira.5wyxi.com/files/4a148e37-10b4-4697-9e25-b1360d49ba63",
+  "file": "https://phira.5wyxi.com/files/c424ff98-b4f6-4255-9b9e-6e00d37870a8",
   "hidden": false,
   "id": 87862,
-  "illustration": "https://phira.5wyxi.com/files/a854a13d-f657-4675-9cc2-8e1158324534",
+  "illustration": "https://phira.5wyxi.com/files/32e50254-3ac7-4078-b555-17749a3ee194",
   "illustrator": "秋源时雨&异界SAMA",
   "level": "AT Lv.18?",
   "name": "Risanautr",
-  "preview": "https://phira.5wyxi.com/files/c138bd65-f6c5-4df3-99a3-f5961c09d9a6",
+  "preview": "https://phira.5wyxi.com/files/e63494f7-e62b-4dd8-adbd-d0bd8d2f88f9",
   "ranked": false,
-  "rating": 0.9273462,
-  "ratingCount": 8,
+  "rating": 0.9332512,
+  "ratingCount": 24,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -32,6 +32,6 @@
     "高难",
     "regular"
   ],
-  "updated": "2026-12-23T08:24:45.812882Z",
+  "updated": "2026-12-24T02:53:09.191182304Z",
   "uploader": 4656927
 }

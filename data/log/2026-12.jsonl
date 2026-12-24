@@ -374,3 +374,9 @@
 {"changed": ["updated"], "division": "regular", "event": "updated", "id": 87837, "ts": "2026-12-23T21:15:02Z"}
 {"changed": ["updated"], "division": "regular", "event": "updated", "id": 85271, "ts": "2026-12-23T21:15:03Z"}
 {"changed": ["updated"], "division": "regular", "event": "updated", "id": 83785, "ts": "2026-12-23T21:15:03Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 88044, "ts": "2026-12-24T10:07:28Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 88017, "ts": "2026-12-24T10:07:28Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 87982, "ts": "2026-12-24T10:07:28Z"}
+{"changed": ["chartUpdated", "file", "illustration", "preview", "updated"], "division": "regular", "event": "updated", "id": 87862, "ts": "2026-12-24T10:07:28Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 85841, "ts": "2026-12-24T10:07:29Z"}
+{"changed": ["chartUpdated", "description", "file", "illustration", "preview", "updated"], "division": "regular", "event": "updated", "id": 78646, "ts": "2026-12-24T10:07:29Z"}
