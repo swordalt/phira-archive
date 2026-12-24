@@ -386,3 +386,6 @@
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 83969, "ts": "2026-12-24T17:39:56Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 87516, "ts": "2026-12-24T17:39:56Z"}
 {"changed": ["chartUpdated", "updated"], "division": "regular", "event": "updated", "id": 78646, "ts": "2026-12-24T17:39:56Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 88074, "ts": "2026-12-24T22:45:49Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 83969, "ts": "2026-12-24T22:45:51Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 87516, "ts": "2026-12-24T22:45:51Z"}

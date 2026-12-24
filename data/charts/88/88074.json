@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-24T17:39:56Z",
-    "lastChanged": "2026-12-24T17:39:56Z",
-    "revisions": 1
+    "lastChanged": "2026-12-24T22:45:49Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-24T11:59:47.994472Z",
   "charter": "tikkit",
@@ -22,8 +22,8 @@
   "name": "こんなはずじゃなくて",
   "preview": "https://phira.5wyxi.com/files/1537be0b-b8db-425d-9159-53c72346f3c6",
   "ranked": false,
-  "rating": 0.8465793,
-  "ratingCount": 14,
+  "rating": 0.857659,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -31,6 +31,6 @@
     "kyiku",
     "regular"
   ],
-  "updated": "2026-12-24T15:11:19.197047Z",
+  "updated": "2026-12-24T15:11:19.197047659Z",
   "uploader": 683941
 }
