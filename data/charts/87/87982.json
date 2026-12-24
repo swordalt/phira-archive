@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-24T10:07:28Z",
-    "lastChanged": "2026-12-24T10:07:28Z",
-    "revisions": 1
+    "lastChanged": "2026-12-24T17:39:56Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-23T03:18:46.453459Z",
   "charter": "ownenr",
@@ -22,14 +22,14 @@
   "name": "GOODWORLD",
   "preview": "https://phira.5wyxi.com/files/6ede2f39-7e49-4d18-bc22-95663223ff24",
   "ranked": false,
-  "rating": 0.78993386,
-  "ratingCount": 11,
+  "rating": 0.86677885,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-24T06:00:52.094658Z",
+  "updated": "2026-12-24T06:00:52.094658914Z",
   "uploader": 1363988
 }

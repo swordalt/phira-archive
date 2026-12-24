@@ -1,0 +1,36 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-24T17:39:56Z",
+    "lastChanged": "2026-12-24T17:39:56Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-24T11:59:47.994472Z",
+  "charter": "tikkit",
+  "composer": "kyiku",
+  "created": "2026-12-24T11:59:47.994472Z",
+  "description": "b站：祈梦Tii\n谱面预览BV1MyUpzHEZs\n\n定数｜15.2\n物量｜1160\n耗时｜14d\n写谱时长｜30h\n事件数｜38000+\n\n感谢@Himawarin.#97518 的雪中送碳！最后时刻帮我补了一些动效和表演\n近期比较满意的一张谱面！\n希望你玩的开心！",
+  "difficulty": 15.200001,
+  "file": "https://phira.5wyxi.com/files/cb18d374-93b2-404b-8af4-176c7aee61ea",
+  "hidden": false,
+  "id": 88074,
+  "illustration": "https://phira.5wyxi.com/files/7553f04e-f3e6-455c-ba77-1f925c3b7f0d",
+  "illustrator": "si",
+  "level": "IN Lv.15",
+  "name": "こんなはずじゃなくて",
+  "preview": "https://phira.5wyxi.com/files/1537be0b-b8db-425d-9159-53c72346f3c6",
+  "ranked": false,
+  "rating": 0.8465793,
+  "ratingCount": 14,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "kyiku",
+    "regular"
+  ],
+  "updated": "2026-12-24T15:11:19.197047Z",
+  "uploader": 683941
+}

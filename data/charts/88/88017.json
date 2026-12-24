@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-24T10:07:28Z",
-    "lastChanged": "2026-12-24T10:07:28Z",
-    "revisions": 1
+    "lastChanged": "2026-12-24T17:39:56Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-23T13:09:38.917881Z",
   "charter": "Zestsauce",
@@ -22,14 +22,14 @@
   "name": "Tales of Misery",
   "preview": "https://phira.5wyxi.com/files/648e059a-c030-43f0-a374-fd47bce0bb07",
   "ranked": false,
-  "rating": 0.8533043,
-  "ratingCount": 7,
+  "rating": 0.8051231,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-24T06:23:34.417799Z",
+  "updated": "2026-12-24T06:23:34.417799259Z",
   "uploader": 91797
 }
