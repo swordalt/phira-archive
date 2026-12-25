@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-22T11:23:45Z",
-    "lastChanged": "2026-12-22T19:12:00Z",
-    "revisions": 2
+    "lastChanged": "2026-12-25T02:59:43Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-12-18T17:34:13.233079Z",
   "charter": "xXxXXxX(Q)",
@@ -22,14 +22,14 @@
   "name": "バグ",
   "preview": "https://phira.5wyxi.com/files/743662b3-e833-4590-a8c5-3a7e9aa21b94",
   "ranked": false,
-  "rating": 0.9034923,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.9223309,
+  "ratingCount": 91,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-22T04:04:49.563065496Z",
+  "updated": "2026-12-22T04:04:49.563065Z",
   "uploader": 101482
 }
