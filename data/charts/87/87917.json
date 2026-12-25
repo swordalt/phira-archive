@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-25T10:17:00Z",
+    "lastChanged": "2026-12-25T10:17:00Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-21T20:29:21.252552Z",
+  "charter": "JING*27",
+  "composer": "DECO*27 feat. 初音ミク",
+  "created": "2026-12-21T20:29:21.252552Z",
+  "description": "曲名:モニタリング(Monitoring)\n曲师:DECO*27\n曲绘:kee\n谱师:我\n谱面物量:182\n谱面难度:16.4\n————————————————————————————————\n本来想当生贺谱来着，写的时候已经快来不及了，然后没什么时间写，所以到现在才写完(11.8)好像也可以当3神话贺谱()\n这次试着把多指配置写好点了，也试着创了点新，希望这次不会太差\n*在物量方面有些小巧思，有没有人能发现\n————————————————————————————————\nEnjoy~",
+  "difficulty": 16.400002,
+  "file": "https://phira.5wyxi.com/files/b6fa4d78-9f9a-4b54-8367-a30e54cb8a05",
+  "hidden": false,
+  "id": 87917,
+  "illustration": "https://phira.5wyxi.com/files/a8ed02b2-6cdc-4cd9-91f3-9207a38665ba",
+  "illustrator": "kee",
+  "level": "AT Lv.16",
+  "name": "モニタリング",
+  "preview": "https://phira.5wyxi.com/files/7eb40f33-452c-4d5f-b53f-20320a7e4c5f",
+  "ranked": false,
+  "rating": 0.8876434,
+  "ratingCount": 0,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-25T03:18:14.794091Z",
+  "uploader": 811715
+}

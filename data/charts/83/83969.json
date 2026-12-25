@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-24T17:39:56Z",
-    "lastChanged": "2026-12-24T22:45:51Z",
-    "revisions": 2
+    "lastChanged": "2026-12-25T10:17:01Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-11-15T02:04:32.952209Z",
   "charter": "天使之铃",
@@ -22,14 +22,14 @@
   "name": "えんじぇりっく⇒べる",
   "preview": "https://phira.5wyxi.com/files/7e2b6d66-2ddd-48f3-8439-8fb561259280",
   "ranked": false,
-  "rating": 0.84718174,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.9131161,
+  "ratingCount": 20,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-24T15:12:54.284675245Z",
+  "updated": "2026-12-24T15:12:54.284675Z",
   "uploader": 429840
 }
