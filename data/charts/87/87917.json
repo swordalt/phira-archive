@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-25T10:17:00Z",
-    "lastChanged": "2026-12-25T10:17:00Z",
-    "revisions": 1
+    "lastChanged": "2026-12-25T22:45:32Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-21T20:29:21.252552Z",
   "charter": "JING*27",
@@ -22,11 +22,11 @@
   "name": "モニタリング",
   "preview": "https://phira.5wyxi.com/files/7eb40f33-452c-4d5f-b53f-20320a7e4c5f",
   "ranked": false,
-  "rating": 0.8876434,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.8953769,
+  "ratingCount": 102,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
