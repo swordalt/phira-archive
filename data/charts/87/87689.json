@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-25T10:17:10Z",
-    "lastChanged": "2026-12-25T10:17:10Z",
-    "revisions": 1
+    "lastChanged": "2026-12-25T17:39:20Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-19T14:21:39.402958Z",
   "charter": "赤夜",
@@ -22,7 +22,7 @@
   "name": "17th EDM from ??? VS the ???",
   "preview": "https://phira.5wyxi.com/files/c3bbff29-3583-4e10-8a00-789c3ec95b7f",
   "ranked": false,
-  "rating": null,
+  "rating": 0.70983166,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -33,6 +33,6 @@
     "技",
     "plain"
   ],
-  "updated": "2026-12-25T06:29:27.158986Z",
+  "updated": "2026-12-25T06:29:27.158986643Z",
   "uploader": 1479644
 }
