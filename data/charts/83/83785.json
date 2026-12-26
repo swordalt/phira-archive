@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-23T15:42:28Z",
-    "lastChanged": "2026-12-23T21:15:03Z",
-    "revisions": 2
+    "lastChanged": "2026-12-26T16:15:52Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-11-13T14:57:13.579541Z",
   "charter": "星辰-O-咫-v-涯-O",
@@ -22,14 +22,14 @@
   "name": "精卫",
   "preview": "https://phira.5wyxi.com/files/5bc6856f-4ffa-4191-9b84-2e937faf8a22",
   "ranked": false,
-  "rating": 0.92775154,
-  "ratingCount": 0,
-  "reviewed": true,
+  "rating": 0.92208093,
+  "ratingCount": 2469,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-23T11:29:36.268577248Z",
+  "updated": "2026-12-23T11:29:36.268577Z",
   "uploader": 2429600
 }

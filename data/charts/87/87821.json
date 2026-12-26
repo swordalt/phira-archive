@@ -1,0 +1,41 @@
+{
+  "_archive": {
+    "divisions": [
+      "plain"
+    ],
+    "firstSeen": "2026-12-26T16:15:58Z",
+    "lastChanged": "2026-12-26T16:15:58Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-20T11:49:26.060461Z",
+  "charter": "吹风扇的猫败",
+  "composer": "Xyris",
+  "created": "2026-12-20T11:49:26.060461Z",
+  "description": "神谱，本人上传，原本是个无理at19谱，现在削弱成有理at18",
+  "difficulty": 18.600002,
+  "file": "https://phira.5wyxi.com/files/ff85c2f2-220e-44ba-abda-2e8ca84089c1",
+  "hidden": false,
+  "id": 87821,
+  "illustration": "https://phira.5wyxi.com/files/28b1a1ef-896f-4dd1-902f-55f0576bad36",
+  "illustrator": "",
+  "level": "神罰AT.18",
+  "name": "Eviternity",
+  "preview": "https://phira.5wyxi.com/files/31a7b8c0-c866-447f-b3a3-58e6a52be944",
+  "ranked": false,
+  "rating": 0.7702763,
+  "ratingCount": 4,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "神谱",
+    "高难",
+    "at18",
+    "猫败",
+    "故事版",
+    "shader",
+    "plain"
+  ],
+  "updated": "2026-12-26T10:41:51.495235Z",
+  "uploader": 2360752
+}
