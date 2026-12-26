@@ -4,32 +4,32 @@
       "regular"
     ],
     "firstSeen": "2026-09-22T14:44:17Z",
-    "lastChanged": "2026-12-26T02:54:30Z",
-    "revisions": 8
+    "lastChanged": "2026-12-26T09:44:41Z",
+    "revisions": 9
   },
-  "chartUpdated": "2026-12-25T16:16:52.144876Z",
+  "chartUpdated": "2026-12-26T03:40:40.844501341Z",
   "charter": "qsn273",
   "composer": "Sdklmr、西拜啦",
   "created": "2026-09-21T11:39:26.361189Z",
-  "description": "真的是谱师本人上传\n第12次制谱\n完成于26/9/20\nb站 用户名：bili_38853224849\n\n12/12更新：重写了部分段落\n12/24更新：修复了318～501cb的判定bug。改谱比较频繁斯密马赛",
+  "description": "真的是谱师本人上传\n第12次制谱\n完成于26/9/20\nb站 用户名：bili_38853224849\n\n12/12更新：重写了部分段落\n12/24更新：修复了318～501cb的判定bug。改谱比较频繁斯密马赛\n12/26紧急更新：修复了若干bug",
   "difficulty": 16.7,
-  "file": "https://phira.5wyxi.com/files/74e2d3a9-5c11-46ec-b1d0-871dda635f6a",
+  "file": "https://phira.5wyxi.com/files/98539140-689a-4ea1-b38d-de779a0abd51",
   "hidden": false,
   "id": 78646,
-  "illustration": "https://phira.5wyxi.com/files/f487e4a3-466b-4f3c-94b6-b63855ec25a3",
+  "illustration": "https://phira.5wyxi.com/files/8b8c506c-e6e2-4fd6-aab9-292af23d8e44",
   "illustrator": "",
   "level": "IN Lv.16",
   "name": "瑠璃色",
-  "preview": "https://phira.5wyxi.com/files/6968bd15-c498-4742-b9e4-6d982f006460",
+  "preview": "https://phira.5wyxi.com/files/4a434732-9847-4d5d-80d3-273537f1109e",
   "ranked": false,
-  "rating": 0.8930343,
-  "ratingCount": 234,
+  "rating": 0.8934125,
+  "ratingCount": 236,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-25T16:16:52.144876Z",
+  "updated": "2026-12-26T03:40:40.844501341Z",
   "uploader": 1940576
 }
