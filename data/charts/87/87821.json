@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-26T16:15:58Z",
-    "lastChanged": "2026-12-26T16:15:58Z",
-    "revisions": 1
+    "lastChanged": "2026-12-26T20:47:32Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-20T11:49:26.060461Z",
   "charter": "吹风扇的猫败",
@@ -22,8 +22,8 @@
   "name": "Eviternity",
   "preview": "https://phira.5wyxi.com/files/31a7b8c0-c866-447f-b3a3-58e6a52be944",
   "ranked": false,
-  "rating": 0.7702763,
-  "ratingCount": 4,
+  "rating": 0.7922038,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -36,6 +36,6 @@
     "shader",
     "plain"
   ],
-  "updated": "2026-12-26T10:41:51.495235Z",
+  "updated": "2026-12-26T10:41:51.495235966Z",
   "uploader": 2360752
 }

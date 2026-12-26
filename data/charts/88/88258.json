@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-26T16:15:50Z",
-    "lastChanged": "2026-12-26T16:15:50Z",
-    "revisions": 1
+    "lastChanged": "2026-12-26T20:47:27Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-26T11:49:54.610757Z",
   "charter": "YAKINDER",
@@ -22,14 +22,14 @@
   "name": "遗失的心跳",
   "preview": "https://phira.5wyxi.com/files/9619b72d-e468-46f6-b6d3-76b6fadfb221",
   "ranked": false,
-  "rating": 0.9119168,
-  "ratingCount": 391,
+  "rating": 0.91475856,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-26T11:54:21.787455Z",
+  "updated": "2026-12-26T11:54:21.787455181Z",
   "uploader": 2538
 }

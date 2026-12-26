@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-26T16:15:50Z",
-    "lastChanged": "2026-12-26T16:15:50Z",
-    "revisions": 1
+    "lastChanged": "2026-12-26T20:47:27Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-26T11:41:18.218421Z",
   "charter": "TeamSR",
@@ -22,14 +22,14 @@
   "name": "泡沫",
   "preview": "https://phira.5wyxi.com/files/35357f78-f3e6-4054-b7e4-64e269472116",
   "ranked": false,
-  "rating": 0.9173332,
-  "ratingCount": 367,
+  "rating": 0.9147572,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-26T11:42:05.082871Z",
+  "updated": "2026-12-26T11:42:05.082871386Z",
   "uploader": 2538
 }
