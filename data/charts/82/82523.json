@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-11-05T15:23:26Z",
-    "lastChanged": "2026-11-22T12:59:28Z",
-    "revisions": 2
+    "lastChanged": "2026-12-27T11:34:38Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-10-30T12:21:19.725761Z",
   "charter": "MY Words are crystallized",
@@ -22,11 +22,11 @@
   "name": "crystallized",
   "preview": "https://phira.5wyxi.com/files/3f0b706d-ff40-4ae3-a265-d4283f46a486",
   "ranked": false,
-  "rating": 0.9505836,
-  "ratingCount": 288,
-  "reviewed": false,
+  "rating": 0.9482039,
+  "ratingCount": 392,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],

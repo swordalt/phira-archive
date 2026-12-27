@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-09-21T02:06:30Z",
-    "lastChanged": "2026-11-22T13:02:04Z",
-    "revisions": 2
+    "lastChanged": "2026-12-27T11:37:09Z",
+    "revisions": 3
   },
   "chartUpdated": "2025-08-19T07:57:40.575381Z",
   "charter": "qx＆cat",
@@ -22,11 +22,11 @@
   "name": "千本桜",
   "preview": "https://phira.5wyxi.com/files/3786fa62-0104-4aa6-9e46-8f228576ff19",
   "ranked": false,
-  "rating": 0.95191437,
-  "ratingCount": 772,
-  "reviewed": true,
+  "rating": 0.95166445,
+  "ratingCount": 793,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "plain"
   ],

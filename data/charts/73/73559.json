@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:05:09Z",
-    "lastChanged": "2026-11-22T12:59:08Z",
-    "revisions": 2
+    "lastChanged": "2026-12-27T11:34:13Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-08-16T12:36:16.420922Z",
   "charter": "The ARK.",
@@ -22,11 +22,11 @@
   "name": "Ark in the blood sky",
   "preview": "https://phira.5wyxi.com/files/cadb8602-eb42-49f1-a6cc-a0bffbf7c300",
   "ranked": false,
-  "rating": 0.8728469,
-  "ratingCount": 316,
-  "reviewed": true,
+  "rating": 0.8735197,
+  "ratingCount": 334,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],

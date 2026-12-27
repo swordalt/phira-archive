@@ -4,10 +4,10 @@
       "regular"
     ],
     "firstSeen": "2026-09-21T02:04:57Z",
-    "lastChanged": "2026-12-13T17:26:10Z",
-    "revisions": 3
+    "lastChanged": "2026-12-27T11:33:41Z",
+    "revisions": 4
   },
-  "chartUpdated": "2026-12-13T13:36:34.556371335Z",
+  "chartUpdated": "2026-12-13T13:36:34.556371Z",
   "charter": "SSH vs. HSH vs. HSS",
   "composer": "OMGMG vs. MAPLEX vs. Choefeker",
   "created": "2026-07-11T14:40:16.226071Z",
@@ -22,14 +22,14 @@
   "name": "凛冬之舞",
   "preview": "https://phira.5wyxi.com/files/91619777-23ab-41d8-a529-030f5df03373",
   "ranked": false,
-  "rating": 0.9126885,
-  "ratingCount": 989,
-  "reviewed": true,
+  "rating": 0.91647357,
+  "ratingCount": 1208,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-13T13:36:34.556371335Z",
+  "updated": "2026-12-13T13:36:34.556371Z",
   "uploader": 1487585
 }
