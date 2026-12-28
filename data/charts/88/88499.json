@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2026-12-28T16:22:19Z",
+    "lastChanged": "2026-12-28T16:22:19Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-28T12:30:01.837801Z",
+  "charter": "Astellar / Tyarnl_83",
+  "composer": "Ludicin",
+  "created": "2026-12-28T12:30:01.837801Z",
+  "description": "第一次尝试比较大胆的写法，算是实验谱，如有不足还请多包涵\n\n你知道吗，铋的半衰期约为201亿亿年，为目前宇宙年龄的14.6亿倍\n\nnote：3111\nevent：133473\n\n为了保证不出现表演问题，请使用最新版phira进行游玩，并尽量使用平板设备",
+  "difficulty": 18.900002,
+  "file": "https://phira.5wyxi.com/files/03a224bb-2422-482b-a31e-9e4497b3c6d6",
+  "hidden": false,
+  "id": 88499,
+  "illustration": "https://phira.5wyxi.com/files/955ce3dc-a3c9-4802-add4-3777d617698a",
+  "illustrator": "kazari_tayu",
+  "level": "AT Lv.18+",
+  "name": "Bismuth",
+  "preview": "https://phira.5wyxi.com/files/88d02f87-68c7-47a4-b20e-bdae1eb25fc0",
+  "ranked": false,
+  "rating": 0.8604893,
+  "ratingCount": 12,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2026-12-28T12:52:52.319944Z",
+  "uploader": 4035649
+}
