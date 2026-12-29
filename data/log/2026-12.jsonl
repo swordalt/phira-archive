@@ -505,3 +505,6 @@
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 88526, "ts": "2026-12-29T17:08:35Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 88520, "ts": "2026-12-29T17:08:35Z"}
 {"changed": ["*new*"], "division": "regular", "event": "new", "id": 87462, "ts": "2026-12-29T17:08:36Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 88526, "ts": "2026-12-29T23:27:39Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 88520, "ts": "2026-12-29T23:27:39Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 87462, "ts": "2026-12-29T23:27:40Z"}
