@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-28T16:22:21Z",
-    "lastChanged": "2026-12-28T16:22:21Z",
-    "revisions": 1
+    "lastChanged": "2026-12-29T00:59:57Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-19T15:03:16.756754Z",
   "charter": "Tristan",
@@ -23,13 +23,13 @@
   "preview": "https://phira.5wyxi.com/files/f733b99b-9e72-44e5-b7fc-4507925ed318",
   "ranked": false,
   "rating": 0.7546584,
-  "ratingCount": 4,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-28T14:31:43.377999Z",
+  "updated": "2026-12-28T14:31:43.377999625Z",
   "uploader": 313073
 }

@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-28T16:22:19Z",
-    "lastChanged": "2026-12-28T16:22:19Z",
-    "revisions": 1
+    "lastChanged": "2026-12-29T00:59:56Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-28T12:30:01.837801Z",
   "charter": "Astellar / Tyarnl_83",
@@ -22,14 +22,14 @@
   "name": "Bismuth",
   "preview": "https://phira.5wyxi.com/files/88d02f87-68c7-47a4-b20e-bdae1eb25fc0",
   "ranked": false,
-  "rating": 0.8604893,
-  "ratingCount": 12,
+  "rating": 0.8682975,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-28T12:52:52.319944Z",
+  "updated": "2026-12-28T12:52:52.319944512Z",
   "uploader": 4035649
 }
