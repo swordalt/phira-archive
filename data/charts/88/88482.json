@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-28T16:22:19Z",
-    "lastChanged": "2026-12-29T00:59:56Z",
-    "revisions": 2
+    "lastChanged": "2026-12-29T08:11:03Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-12-28T09:47:51.262339Z",
   "charter": "oxhorns",
@@ -22,14 +22,14 @@
   "name": "La Fouldre",
   "preview": "https://phira.5wyxi.com/files/7cd11abb-d275-40f9-8133-d6852760f416",
   "ranked": false,
-  "rating": 0.85949206,
-  "ratingCount": 0,
+  "rating": 0.85117316,
+  "ratingCount": 20,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-28T12:51:56.391320341Z",
+  "updated": "2026-12-28T12:51:56.391320Z",
   "uploader": 1595402
 }

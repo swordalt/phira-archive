@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-27T07:02:59Z",
-    "lastChanged": "2026-12-27T11:34:47Z",
-    "revisions": 2
+    "lastChanged": "2026-12-29T08:11:03Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-12-26T16:16:23.046129Z",
   "charter": "叁佰伍拾肆",
@@ -22,14 +22,14 @@
   "name": "Oshama Scramble!",
   "preview": "https://phira.5wyxi.com/files/1c10baa6-2094-4a31-8cb7-5ab91f86592c",
   "ranked": false,
-  "rating": 0.9268886,
-  "ratingCount": 0,
+  "rating": 0.904782,
+  "ratingCount": 150,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-27T03:51:44.308041792Z",
+  "updated": "2026-12-27T03:51:44.308041Z",
   "uploader": 4711229
 }

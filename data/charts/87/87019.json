@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-13T17:26:20Z",
-    "lastChanged": "2026-12-13T19:34:52Z",
-    "revisions": 2
+    "lastChanged": "2026-12-29T08:11:12Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-12-12T17:55:40.344084Z",
   "charter": "No Name",
@@ -22,8 +22,8 @@
   "name": "Gray Heaven",
   "preview": "https://phira.5wyxi.com/files/810d2018-c851-4172-832d-f712d5981e48",
   "ranked": false,
-  "rating": 0.80552316,
-  "ratingCount": 0,
+  "rating": 0.8533043,
+  "ratingCount": 7,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -35,6 +35,6 @@
     "高难",
     "plain"
   ],
-  "updated": "2026-12-13T04:04:49.082251582Z",
+  "updated": "2026-12-13T04:04:49.082251Z",
   "uploader": 400827
 }

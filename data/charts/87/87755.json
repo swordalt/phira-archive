@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-20T07:56:29Z",
-    "lastChanged": "2026-12-20T10:33:45Z",
-    "revisions": 2
+    "lastChanged": "2026-12-29T08:11:12Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-12-20T03:53:00.954538Z",
   "charter": "Re1y_",
@@ -22,8 +22,8 @@
   "name": "Entanglement",
   "preview": "https://phira.5wyxi.com/files/d0575d69-f56a-46fa-9dd0-3a3caa778435",
   "ranked": false,
-  "rating": 0.7334212,
-  "ratingCount": 0,
+  "rating": 0.856128,
+  "ratingCount": 6,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -31,6 +31,6 @@
     "4K",
     "plain"
   ],
-  "updated": "2026-12-20T07:05:06.500991311Z",
+  "updated": "2026-12-20T07:05:06.500991Z",
   "uploader": 4500892
 }

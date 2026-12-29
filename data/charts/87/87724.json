@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2026-12-27T07:03:04Z",
-    "lastChanged": "2026-12-27T11:38:26Z",
-    "revisions": 2
+    "lastChanged": "2026-12-29T08:11:12Z",
+    "revisions": 3
   },
   "chartUpdated": "2026-12-19T19:21:30.504125Z",
   "charter": "E_Rizon",
@@ -22,8 +22,8 @@
   "name": "Dear Eternity",
   "preview": "https://phira.5wyxi.com/files/28ca1dad-5742-4733-8e73-349fdd549ed4",
   "ranked": false,
-  "rating": 0.85248584,
-  "ratingCount": 0,
+  "rating": 0.8731784,
+  "ratingCount": 14,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -31,6 +31,6 @@
     "5K",
     "plain"
   ],
-  "updated": "2026-12-27T02:25:50.716771350Z",
+  "updated": "2026-12-27T02:25:50.716771Z",
   "uploader": 21375
 }
