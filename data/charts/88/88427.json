@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-31T17:50:15Z",
-    "lastChanged": "2026-12-31T17:50:15Z",
-    "revisions": 1
+    "lastChanged": "2026-12-31T23:27:21Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-27T13:07:04.971640Z",
   "charter": "WNS-1024",
@@ -22,14 +22,14 @@
   "name": "CHINA - P",
   "preview": "https://phira.5wyxi.com/files/f191415b-ea25-4687-8f09-277678ae529c",
   "ranked": false,
-  "rating": 0.91221315,
-  "ratingCount": 27,
+  "rating": 0.9193327,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-31T13:56:05.510611Z",
+  "updated": "2026-12-31T13:56:05.510611691Z",
   "uploader": 2179889
 }
