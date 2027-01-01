@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2027-01-01T15:45:19Z",
-    "lastChanged": "2027-01-01T15:45:19Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T22:10:09Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-09-28T13:57:50.225690Z",
   "charter": "小柏",
@@ -22,8 +22,8 @@
   "name": "ÅMARA(大未来電脳)",
   "preview": "https://phira.5wyxi.com/files/4f430aa5-aee7-44c4-b3d9-3d07ea072f3f",
   "ranked": false,
-  "rating": 0.8863651,
-  "ratingCount": 12,
+  "rating": 0.8874607,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -33,6 +33,6 @@
     "Hybrid",
     "plain"
   ],
-  "updated": "2027-01-01T08:01:54.192780Z",
+  "updated": "2027-01-01T08:01:54.192780847Z",
   "uploader": 2127106
 }

@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2027-01-01T15:45:17Z",
-    "lastChanged": "2027-01-01T15:45:17Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T22:10:08Z",
+    "revisions": 2
   },
   "chartUpdated": "2027-01-01T12:01:51.789570Z",
   "charter": "YMEA",
@@ -22,14 +22,14 @@
   "name": "Akatsuki",
   "preview": "https://phira.5wyxi.com/files/614fccab-dda2-482a-865b-d234851cafa6",
   "ranked": false,
-  "rating": 0.76758695,
-  "ratingCount": 2,
+  "rating": 0.81567323,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "plain"
   ],
-  "updated": "2027-01-01T14:06:20.970748Z",
+  "updated": "2027-01-01T14:06:20.970748200Z",
   "uploader": 4716667
 }

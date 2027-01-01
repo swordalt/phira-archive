@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2027-01-01T15:45:02Z",
-    "lastChanged": "2027-01-01T15:45:02Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T22:10:04Z",
+    "revisions": 2
   },
   "chartUpdated": "2027-01-01T10:41:58.216003Z",
   "charter": "StellarTrace Charting Team -FriendShip-",
@@ -22,14 +22,14 @@
   "name": "Never Say Goodbye",
   "preview": "https://phira.5wyxi.com/files/0531415f-9891-43c1-902d-1b645a88f86f",
   "ranked": false,
-  "rating": 0.7889612,
-  "ratingCount": 13,
+  "rating": 0.7617807,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2027-01-01T14:03:07.746248Z",
+  "updated": "2027-01-01T14:03:07.746248660Z",
   "uploader": 230
 }

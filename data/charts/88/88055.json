@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2027-01-01T15:45:17Z",
-    "lastChanged": "2027-01-01T15:45:17Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T22:10:08Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-24T08:26:46.067035Z",
   "charter": "TEC109",
@@ -22,8 +22,8 @@
   "name": "PUPA",
   "preview": "https://phira.5wyxi.com/files/47493b74-3de7-42e7-ae29-36178456887a",
   "ranked": false,
-  "rating": 0.9043807,
-  "ratingCount": 18,
+  "rating": 0.90488017,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
@@ -35,6 +35,6 @@
     "长条海",
     "plain"
   ],
-  "updated": "2027-01-01T06:56:56.734831Z",
+  "updated": "2027-01-01T06:56:56.734831595Z",
   "uploader": 4614205
 }

@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2027-01-01T15:45:02Z",
-    "lastChanged": "2027-01-01T15:45:02Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T22:10:04Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-31T17:35:31.181330Z",
   "charter": "Suds - Praying for a Crystal Soul",
@@ -22,14 +22,14 @@
   "name": "Elysian Elegy",
   "preview": "https://phira.5wyxi.com/files/6fb11741-f9f8-4913-bedc-6eb95a75fa28",
   "ranked": false,
-  "rating": 0.9490412,
-  "ratingCount": 101,
+  "rating": 0.9492662,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2027-01-01T06:52:54.792403Z",
+  "updated": "2027-01-01T06:52:54.792403083Z",
   "uploader": 1198268
 }

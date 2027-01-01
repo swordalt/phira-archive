@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2027-01-01T15:45:02Z",
-    "lastChanged": "2027-01-01T15:45:02Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T22:10:04Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-31T16:09:39.000278Z",
   "charter": "qiqi_Lemon",
@@ -22,14 +22,14 @@
   "name": "고양이인줄 알았는데 연금술사",
   "preview": "https://phira.5wyxi.com/files/188d0160-c61e-4fed-9839-5b2fc3cab4f8",
   "ranked": false,
-  "rating": 0.94379586,
-  "ratingCount": 144,
+  "rating": 0.94688565,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2027-01-01T06:37:23.824282Z",
+  "updated": "2027-01-01T06:37:23.824282628Z",
   "uploader": 945853
 }
