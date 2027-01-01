@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2027-01-01T06:37:00Z",
+    "lastChanged": "2027-01-01T06:37:00Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-31T16:09:22.629355Z",
+  "charter": "某轩哟",
+  "composer": "void feat.Salita",
+  "created": "2026-12-31T16:09:22.629355Z",
+  "description": "谱面由哔哩哔哩@某轩哟本人上传",
+  "difficulty": 14.600001,
+  "file": "https://phira.5wyxi.com/files/8948f575-0979-4faf-b931-6f9c59df14d4",
+  "hidden": false,
+  "id": 88725,
+  "illustration": "https://phira.5wyxi.com/files/a17fcbde-dabd-44a3-9a39-44bb42af3bf6",
+  "illustrator": "HARDLOVE",
+  "level": "IN ",
+  "name": "Act Beloved",
+  "preview": "https://phira.5wyxi.com/files/9f6aad3f-66d7-4c96-8d2e-f5ede47f9ced",
+  "ranked": false,
+  "rating": 0.87883484,
+  "ratingCount": 0,
+  "reviewed": false,
+  "stable": false,
+  "stableRequest": true,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2027-01-01T02:29:43.436367Z",
+  "uploader": 6209
+}

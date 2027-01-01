@@ -1,0 +1,38 @@
+{
+  "_archive": {
+    "divisions": [
+      "plain"
+    ],
+    "firstSeen": "2027-01-01T06:37:17Z",
+    "lastChanged": "2027-01-01T06:37:17Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-11-29T02:20:38.458004Z",
+  "charter": "world.execute(lolicat);",
+  "composer": "Mili",
+  "created": "2026-11-29T02:20:38.458004Z",
+  "description": "1010/2287\n本人上传，双指低难谱面，感谢游玩",
+  "difficulty": 3.0,
+  "file": "https://phira.5wyxi.com/files/206915c2-9e3a-4759-800e-0d1f1800f7b7",
+  "hidden": false,
+  "id": 85593,
+  "illustration": "https://phira.5wyxi.com/files/cb336075-95a1-4d8f-868a-dc7aa806e92c",
+  "illustrator": "",
+  "level": "Execution Lv.3",
+  "name": "world.execute(me);",
+  "preview": "https://phira.5wyxi.com/files/a0861ff4-0063-444c-b749-8bea2019c333",
+  "ranked": false,
+  "rating": null,
+  "ratingCount": 0,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "双指",
+    "低难",
+    "DFC",
+    "plain"
+  ],
+  "updated": "2027-01-01T06:14:20.865017Z",
+  "uploader": 146927
+}

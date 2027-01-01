@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2026-12-31T23:27:21Z",
-    "lastChanged": "2026-12-31T23:27:21Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T06:37:00Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-31T14:17:13.568327Z",
   "charter": "谱师名义过长看简介",
@@ -22,7 +22,7 @@
   "name": "PANGRAMIST",
   "preview": "https://phira.5wyxi.com/files/1965ec5f-a699-4c59-9088-1504c18a02b5",
   "ranked": false,
-  "rating": null,
+  "rating": 0.89902425,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -30,6 +30,6 @@
   "tags": [
     "regular"
   ],
-  "updated": "2026-12-31T19:07:48.132812Z",
+  "updated": "2026-12-31T19:07:48.132812845Z",
   "uploader": 9376
 }
