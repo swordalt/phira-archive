@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "plain"
+    ],
+    "firstSeen": "2027-01-01T15:45:17Z",
+    "lastChanged": "2027-01-01T15:45:17Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2027-01-01T12:01:51.789570Z",
+  "charter": "YMEA",
+  "composer": "Juggernaut.",
+  "created": "2027-01-01T12:01:51.789570Z",
+  "description": "元旦快乐！\n赶稿出来的谱，感觉质量也算一般吧。\n尾杀切难度大概在e1~e3那里，懒得拿bot测了。\n@メープル雨宮#1867318(曲绘制作)#1867318\n\n快手xB站 洋漫YMEA\nDY YMEA",
+  "difficulty": 35.0,
+  "file": "https://phira.5wyxi.com/files/6799605d-9578-4561-8c42-d85daa7cad12",
+  "hidden": false,
+  "id": 88846,
+  "illustration": "https://phira.5wyxi.com/files/11e6a590-2557-4fb4-ab16-de68140b3c1f",
+  "illustrator": "UK",
+  "level": "4K Challenge Lv.35",
+  "name": "Akatsuki",
+  "preview": "https://phira.5wyxi.com/files/614fccab-dda2-482a-865b-d234851cafa6",
+  "ranked": false,
+  "rating": 0.76758695,
+  "ratingCount": 2,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "plain"
+  ],
+  "updated": "2027-01-01T14:06:20.970748Z",
+  "uploader": 4716667
+}

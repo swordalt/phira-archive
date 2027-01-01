@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2027-01-01T06:37:17Z",
-    "lastChanged": "2027-01-01T06:37:17Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T15:45:19Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-11-29T02:20:38.458004Z",
   "charter": "world.execute(lolicat);",
@@ -22,7 +22,7 @@
   "name": "world.execute(me);",
   "preview": "https://phira.5wyxi.com/files/a0861ff4-0063-444c-b749-8bea2019c333",
   "ranked": false,
-  "rating": null,
+  "rating": 0.8478305,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -33,6 +33,6 @@
     "DFC",
     "plain"
   ],
-  "updated": "2027-01-01T06:14:20.865017Z",
+  "updated": "2027-01-01T06:14:20.865017812Z",
   "uploader": 146927
 }

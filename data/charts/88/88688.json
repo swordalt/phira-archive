@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2027-01-01T15:45:02Z",
+    "lastChanged": "2027-01-01T15:45:02Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-31T12:44:25.384495Z",
+  "charter": "bluesky",
+  "composer": "Camellia",
+  "created": "2026-12-31T12:44:25.384495Z",
+  "description": "b站搬运视频：BV1Zx411w7iT\r\n\r\n还有比例一定要1.5\r\n\r\n24小时内（应该）会在b站上面发视频",
+  "difficulty": 17.2,
+  "file": "https://phira.5wyxi.com/files/89db6b72-79ae-4e8b-b733-87e713a7401d",
+  "hidden": false,
+  "id": 88688,
+  "illustration": "https://phira.5wyxi.com/files/df4f4ba6-16f8-4569-bc60-dbddd4eaa752",
+  "illustrator": "TORO缶",
+  "level": "AT Lv.17",
+  "name": "ココロの質量(feat.初音ミク)",
+  "preview": "https://phira.5wyxi.com/files/242d355c-b57d-43c9-a9ef-c53da1a55044",
+  "ranked": false,
+  "rating": 0.7699225,
+  "ratingCount": 2,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2027-01-01T06:48:16.706249Z",
+  "uploader": 24717
+}

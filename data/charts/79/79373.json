@@ -1,0 +1,38 @@
+{
+  "_archive": {
+    "divisions": [
+      "plain"
+    ],
+    "firstSeen": "2027-01-01T15:45:19Z",
+    "lastChanged": "2027-01-01T15:45:19Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-09-28T13:57:50.225690Z",
+  "charter": "小柏",
+  "composer": "sasakure.UK",
+  "created": "2026-09-28T13:57:50.225690Z",
+  "description": "本人上传。\nDFC 较为综合的混合谱面，有一定爆发要求。\n推荐使用双指游玩。",
+  "difficulty": 11.200005,
+  "file": "https://phira.5wyxi.com/files/48333b30-5d7c-44dc-976d-ded1dddc0814",
+  "hidden": false,
+  "id": 79373,
+  "illustration": "https://phira.5wyxi.com/files/839b78fc-021d-47ac-97b0-e35952857659",
+  "illustrator": "-.- .. .--. . .-. .. -. .-",
+  "level": "Forward Lv.11",
+  "name": "ÅMARA(大未来電脳)",
+  "preview": "https://phira.5wyxi.com/files/4f430aa5-aee7-44c4-b3d9-3d07ea072f3f",
+  "ranked": false,
+  "rating": 0.8863651,
+  "ratingCount": 12,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "DFC",
+    "双指",
+    "Hybrid",
+    "plain"
+  ],
+  "updated": "2027-01-01T08:01:54.192780Z",
+  "uploader": 2127106
+}

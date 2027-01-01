@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2027-01-01T06:37:16Z",
-    "lastChanged": "2027-01-01T06:37:16Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T15:45:17Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-09T14:00:12.861354Z",
   "charter": "moutao",
@@ -22,7 +22,7 @@
   "name": "Hello (BPM) 2023",
   "preview": "https://phira.5wyxi.com/files/c9e7b616-58c8-471d-8b16-cfd279a33942",
   "ranked": false,
-  "rating": null,
+  "rating": 0.76758695,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -35,6 +35,6 @@
     "yml来了随手p",
     "plain"
   ],
-  "updated": "2027-01-01T06:14:04.140410Z",
+  "updated": "2027-01-01T06:14:04.140410733Z",
   "uploader": 19448
 }

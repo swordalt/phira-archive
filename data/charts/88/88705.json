@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2027-01-01T15:45:02Z",
+    "lastChanged": "2027-01-01T15:45:02Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2026-12-31T14:02:31.425143Z",
+  "charter": "-VV340- in 蘇打の都",
+  "composer": "RAI",
+  "created": "2026-12-31T14:02:31.425143Z",
+  "description": "感谢 @Suds#1198268（谱面协作）协助我进行谱面创作\n负责部分：\nSuds：0:18~1:32\n-VV340-：1:32~3:04\n谱面基本信息：\n曲名：謬見の都\n曲师：RAI\n画师：千井千回\n定数：17.0\n事件量：11000+\nBPM：200\n物量：1426（不含fake note）",
+  "difficulty": 17.0,
+  "file": "https://phira.5wyxi.com/files/10bb62de-c0e3-48ed-bc8b-79f1862a1391",
+  "hidden": false,
+  "id": 88705,
+  "illustration": "https://phira.5wyxi.com/files/94ca198a-1938-4e7e-9b6f-2f7c1af58963",
+  "illustrator": "千井千回",
+  "level": "AT  Lv.17",
+  "name": "謬見の都",
+  "preview": "https://phira.5wyxi.com/files/d4aeeb5b-4ffd-433c-8bb4-091ad7b73e7d",
+  "ranked": false,
+  "rating": 0.93906784,
+  "ratingCount": 51,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2027-01-01T06:39:05.195547Z",
+  "uploader": 286971
+}

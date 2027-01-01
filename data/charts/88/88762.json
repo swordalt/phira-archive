@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2027-01-01T06:37:00Z",
-    "lastChanged": "2027-01-01T06:37:00Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T15:45:02Z",
+    "revisions": 2
   },
   "chartUpdated": "2027-01-01T02:51:13.196447Z",
   "charter": "Kamoi",
@@ -22,14 +22,14 @@
   "name": "Enforcement Queen",
   "preview": "https://phira.5wyxi.com/files/50f69489-6013-4425-aa9c-1056e8fccdc2",
   "ranked": false,
-  "rating": 0.890737,
-  "ratingCount": 12,
+  "rating": 0.92528677,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2027-01-01T03:31:38.597263Z",
+  "updated": "2027-01-01T03:31:38.597263494Z",
   "uploader": 165742
 }

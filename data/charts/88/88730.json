@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2027-01-01T06:37:00Z",
-    "lastChanged": "2027-01-01T06:37:00Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T15:45:02Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-31T16:16:20.560210Z",
   "charter": "Meteorite-陨石",
@@ -22,7 +22,7 @@
   "name": "That Girl",
   "preview": "https://phira.5wyxi.com/files/b8dd1581-28cf-4543-b77f-15a2a5424979",
   "ranked": false,
-  "rating": null,
+  "rating": 0.92641824,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -30,6 +30,6 @@
   "tags": [
     "regular"
   ],
-  "updated": "2027-01-01T06:32:56.293025Z",
+  "updated": "2027-01-01T06:32:56.293025890Z",
   "uploader": 96859
 }

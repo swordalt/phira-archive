@@ -1,0 +1,35 @@
+{
+  "_archive": {
+    "divisions": [
+      "regular"
+    ],
+    "firstSeen": "2027-01-01T15:45:02Z",
+    "lastChanged": "2027-01-01T15:45:02Z",
+    "revisions": 1
+  },
+  "chartUpdated": "2027-01-01T10:41:58.216003Z",
+  "charter": "StellarTrace Charting Team -FriendShip-",
+  "composer": "黒魔",
+  "created": "2027-01-01T10:41:58.216003Z",
+  "description": "StellarTraceCup 1st 先行谱面 现已放出。\n作为溯星杯的第一张公开谱面，难度达到了17上位。无论是高潮段的特化玩法，还是各种困难的多指配置，都能带给玩家独特的游玩体验。\n\n首位AP该谱面并将AP手元发至Bilibili 且艾特“溯星杯_Official ”的玩家将获得20元现金悬赏奖励\n以及，对于无论是想要参赛或者是想观战的玩家，都欢迎加入我们的赛事群1108509532\n\n@Lepoice#2186282 (写谱的)\n@EG_KS#230 (吃白饭的)",
+  "difficulty": 17.900003,
+  "file": "https://phira.5wyxi.com/files/a12be0db-784a-4361-b2c9-eb2e7f7798e7",
+  "hidden": false,
+  "id": 88828,
+  "illustration": "https://phira.5wyxi.com/files/68d72133-df4c-4325-b43f-b7a896bf2337",
+  "illustrator": "山山奇 feat. Jimwaz (TXTTXT modified)",
+  "level": "AT Lv.17",
+  "name": "Never Say Goodbye",
+  "preview": "https://phira.5wyxi.com/files/0531415f-9891-43c1-902d-1b645a88f86f",
+  "ranked": false,
+  "rating": 0.7889612,
+  "ratingCount": 13,
+  "reviewed": true,
+  "stable": false,
+  "stableRequest": false,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2027-01-01T14:03:07.746248Z",
+  "uploader": 230
+}

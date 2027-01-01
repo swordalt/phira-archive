@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2027-01-01T06:37:00Z",
-    "lastChanged": "2027-01-01T06:37:00Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T15:45:02Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-31T06:30:52.841757Z",
   "charter": "美味缪可葱",
@@ -22,14 +22,14 @@
   "name": "Echoes of Memoria",
   "preview": "https://phira.5wyxi.com/files/d8cfeb54-205f-4b7d-ac57-863c50079376",
   "ranked": false,
-  "rating": 0.91284275,
-  "ratingCount": 21,
+  "rating": 0.9414268,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2027-01-01T05:37:01.798836Z",
+  "updated": "2027-01-01T05:37:01.798836573Z",
   "uploader": 96667
 }

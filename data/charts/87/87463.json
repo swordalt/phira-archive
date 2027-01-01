@@ -4,8 +4,8 @@
       "plain"
     ],
     "firstSeen": "2027-01-01T06:37:16Z",
-    "lastChanged": "2027-01-01T06:37:16Z",
-    "revisions": 1
+    "lastChanged": "2027-01-01T15:45:17Z",
+    "revisions": 2
   },
   "chartUpdated": "2026-12-18T09:36:51.635659Z",
   "charter": "Noname",
@@ -22,7 +22,7 @@
   "name": "永久リライト",
   "preview": "https://phira.5wyxi.com/files/ffe96a54-2151-49cc-93b7-19df36d8cd0e",
   "ranked": false,
-  "rating": null,
+  "rating": 0.7482895,
   "ratingCount": 0,
   "reviewed": true,
   "stable": false,
@@ -33,6 +33,6 @@
     "双指",
     "plain"
   ],
-  "updated": "2027-01-01T06:13:53.489617Z",
+  "updated": "2027-01-01T06:13:53.489617260Z",
   "uploader": 18912
 }
