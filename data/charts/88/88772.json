@@ -4,8 +4,8 @@
       "regular"
     ],
     "firstSeen": "2027-01-02T03:20:40Z",
-    "lastChanged": "2027-01-02T03:20:40Z",
-    "revisions": 1
+    "lastChanged": "2027-01-02T11:19:29Z",
+    "revisions": 2
   },
   "chartUpdated": "2027-01-01T03:45:54.166169Z",
   "charter": "Ay_bv",
@@ -22,14 +22,14 @@
   "name": "Decoy",
   "preview": "https://phira.5wyxi.com/files/11a745b3-7440-4d1d-87ef-faf754f3cc7d",
   "ranked": false,
-  "rating": 0.8308203,
-  "ratingCount": 10,
+  "rating": 0.8110281,
+  "ratingCount": 0,
   "reviewed": true,
   "stable": false,
   "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2027-01-02T00:32:20.157713Z",
+  "updated": "2027-01-02T00:32:20.157713080Z",
   "uploader": 292969
 }
