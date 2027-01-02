@@ -42,3 +42,5 @@
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 88820, "ts": "2027-01-01T22:10:08Z"}
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 88055, "ts": "2027-01-01T22:10:08Z"}
 {"changed": ["updated"], "division": "plain", "event": "updated", "id": 79373, "ts": "2027-01-01T22:10:09Z"}
+{"changed": ["updated"], "division": "regular", "event": "updated", "id": 88804, "ts": "2027-01-02T03:20:40Z"}
+{"changed": ["*new*"], "division": "regular", "event": "new", "id": 88772, "ts": "2027-01-02T03:20:40Z"}
